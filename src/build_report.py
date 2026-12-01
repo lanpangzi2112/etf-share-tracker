@@ -30,8 +30,14 @@ PALETTE = ["#5b9bd5", "#e8963c", "#4caf50", "#e6c33c", "#9b59b6", "#26a69a",
            "#e8836b", "#8fc98f", "#a3a02e", "#555555"]
 
 # 归一化基准的最低规模（亿份）。主题序列起点低于此值时，百分比会被小基数拉爆
-# （短中期利率债起点 0.0168 亿份 → +76653%），故把起点推到首次达到该规模处
-MIN_BASE = 1.0
+# （历史案例：短中期利率债起点 0.0168 亿份 → +76653%），故把起点推到首次达到该规模处
+# 注意：裁剪只作用于图②基准与有效区间，图①始终展示全量原始份额序列
+MIN_BASE = 100.0
+
+# 图①（累计份额）/ 图②（长期变化率）的横轴起点。2023-01-01 起算：
+# 裁全局轴即可让两图起点前移，图②的 100% 基准也随之改为各主题 2023 年
+# 首个有效值；图③用全量 DAILY_AXIS 的近 N 日窗口，不受影响。
+PLOT_START = pd.Timestamp("2023-01-01")
 
 # 图③（调仓动向）的可用窗口：交易日数。每个窗口回答的问题不同：
 #   5   短线异动（一周内的申赎脉冲）
@@ -308,12 +314,12 @@ def main():
         return vv[-1] if vv else None
 
     def _trim_base(p1):
-        """小基数主题的起点裁剪。
+        """图②归一化基准的小基数起点裁剪（只用于图②，不动图①全量序列）。
 
         序列首日若不足 MIN_BASE 亿份（如短中期利率债起点只有 0.0168 亿份——
         511360 当时是 168 万份的迷你基金），归一化百分比会被基数拉爆
-        （+76653%），毫无解读价值。此处把起点推到「首次达到 MIN_BASE」的
-        位置，之前留断点；全程未达标的极小主题保持原样。
+        （+76653%），毫无解读价值。此处把图②起点推到「首次达到 MIN_BASE」的
+        位置，之前留断点；全程未达标的主题不在图②展示（基准返回 None）。
         返回 (裁剪后的序列, 归一化基准, 裁剪掉的月数)。
         """
         b0 = _first_valid(p1)
@@ -324,10 +330,20 @@ def main():
         i = next((i for i, v in enumerate(p1)
                   if v is not None and v >= MIN_BASE), None)
         if i is None:
-            return p1, b0, 0
+            return p1, None, 0   # 全程未达标 → 图②不展示该主题
         return [None] * i + p1[i:], p1[i], i
 
-    GLOBAL_AXIS = _union_axis(args.freq)
+    # 月频轴元素是 Period，日频是 Timestamp，统一成 Timestamp 再比较
+    def _as_ts(d):
+        return d.to_timestamp() if isinstance(d, pd.Period) else pd.Timestamp(d)
+
+    GLOBAL_AXIS = [d for d in _union_axis(args.freq)
+                   if _as_ts(d) >= PLOT_START]
+    if not GLOBAL_AXIS:
+        raise SystemExit("图①/图②起点 %s 之后无有效数据，请检查 PLOT_START"
+                         % PLOT_START.date())
+    log("图①/图②横轴起点 %s，共 %d 个横轴点"
+        % (GLOBAL_AXIS[0].strftime("%Y-%m"), len(GLOBAL_AXIS)))
 
     # ---------- 每类面板 ----------
     # 图③的日频公共轴：所有主题都用同一串交易日定位窗口，保证同期可比。
@@ -368,14 +384,15 @@ def main():
             xs = [d.strftime("%Y-%m") if args.freq == "month" else d.strftime("%Y-%m-%d")
                   for d in GLOBAL_AXIS]
             raw1 = [_num(v) for v in al.values]
-            p1, b, cut = _trim_base(raw1)
+            p1_trim, b, cut = _trim_base(raw1)
             if cut:
-                log("  小基数裁剪 %s-%s：起点 %.4g 亿份 < %.0f，序列自 %s 起"
+                log("  基准裁剪 %s-%s：起点 %.4g 亿份 < %.0f，图②基准自 %s 起"
                     % (c["name"], theme, _first_valid(raw1), MIN_BASE,
                        GLOBAL_AXIS[cut].strftime("%Y-%m")))
-            p1s[theme] = p1
+            # 图①保留全量序列；裁剪只作用于图②的基准与有效区间
+            p1s[theme] = raw1
             p2s[theme] = [None if v is None else round(v / b * 100, 1)
-                          for v in p1] if b else [None] * len(p1)
+                          for v in p1_trim] if b else [None] * len(p1_trim)
         c["months"] = xs
         c["panel1"] = p1s
         c["panel2"] = p2s
@@ -400,12 +417,15 @@ def main():
 
         # 轴范围（上限与刻度步长都取整：max = step × n，刻度全是整数）
         peak1 = max(max(_valid(v)) for v in p1s.values())
-        peak2 = max(max(_valid(v)) for v in p2s.values())
+        valid2 = [_valid(v) for v in p2s.values()]
+        peak2 = max(max(v) for v in valid2 if v) if any(valid2) else 110
         c["y1max"], c["y1int"] = nice_axis(peak1, 7, 1.12)
         c["y2max"], c["y2int"] = nice_axis(peak2, 5, 1.06, floor_at=110)
 
         # TOP3（按变化幅度绝对值排序，与原看板口径一致；取各序列最后有效值）
-        c["top3_p2"] = fmt_top3(sorted(((n, _last_valid(v) - 100) for n, v in p2s.items()),
+        # 图②全空的主题（全程未达 MIN_BASE）不参与排名
+        c["top3_p2"] = fmt_top3(sorted(((n, _last_valid(v) - 100) for n, v in p2s.items()
+                                        if _last_valid(v) is not None),
                                        key=lambda x: -abs(x[1])))
         # 图③各窗口的 TOP3（按当期变化率绝对值）
         c["top3_flow"] = {N: fmt_top3(sorted(((n, p["y"]) for n, p in flow[N].items()),
@@ -760,6 +780,39 @@ function niceStep(span, n) {
   return 10 * e;
 }
 
+// 与后端 nice_axis 同口径：给定峰值、刻度数、留白系数、下限，返回 [轴上限, 步长]
+function niceAxis(peak, n, pad, floorAt) {
+  let v = peak * pad;
+  if (floorAt != null) v = Math.max(v, floorAt);
+  if (!(v > 0)) return [floorAt || 1, niceStep(floorAt || 1, n) || 1];
+  const e = Math.pow(10, Math.floor(Math.log10(v / n)));
+  for (const m of [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10]) {
+    let step = m * e;
+    if (step * n >= v) {
+      if (step >= 1 && step !== Math.floor(step)) step = Math.ceil(step);
+      return [step * n, step];
+    }
+  }
+  const step = Math.pow(10, Math.floor(Math.log10(v / n)) + 1);
+  return [step * n, step];
+}
+
+// 按当前图例选中的系列重算纵轴：被点掉的系列不参与定轴
+// selOverride 为 legendselectchanged 事件带来的实时选中态，初始化时走 getOption
+function axisFromVisible(chart, store, n, pad, floorAt, selOverride) {
+  let sel = selOverride;
+  if (!sel) {
+    const opt = chart.getOption();
+    sel = (opt.legend && opt.legend[0] && opt.legend[0].selected) || {};
+  }
+  let peak = 0;
+  for (const name in store) {
+    if (sel[name] === false) continue;
+    for (const v of store[name]) if (v != null && v > peak) peak = v;
+  }
+  return niceAxis(peak, n, pad, floorAt);
+}
+
 function ySlider(yMax) {
   return { type: 'slider', yAxisIndex: 0, right: 8, width: 12, top: 56, bottom: 46,
            filterMode: 'none', showDetail: false, brushSelect: false,
@@ -767,8 +820,25 @@ function ySlider(yMax) {
            startValue: 0, endValue: yMax };
 }
 
-function bindYZoom(chart, yMax, yInt) {
-  let lastIv = yInt;
+function bindYZoom(chart, store, n, pad, floorAt) {
+  // 基线随图例选中态重算：点掉高线后，轴上限按剩余系列的峰值收缩
+  let base = axisFromVisible(chart, store, n, pad, floorAt);
+  let baseMax = base[0], baseInt = base[1], lastIv = baseInt;
+  chart.on('legendselectchanged', function (params) {
+    base = axisFromVisible(chart, store, n, pad, floorAt, params.selected);
+    baseMax = base[0]; baseInt = base[1]; lastIv = baseInt;
+    // 必须异步：事件回调里同步 setOption 会打断 ECharts 自身的 legend 应用，
+    // 折线会停在灰色未选中态，直到再点一次空白才重绘。下一帧再改轴即可避开。
+    setTimeout(function () {
+      if (chart.isDisposed()) return;
+      const xz = chart.getOption().dataZoom[0];
+      const xStart = xz && xz.start != null ? xz.start : 0;
+      const xEnd = xz && xz.end != null ? xz.end : 100;
+      chart.setOption({ yAxis: { max: baseMax, interval: baseInt },
+                        dataZoom: [{ start: xStart, end: xEnd },
+                                   { startValue: 0, endValue: baseMax }] });
+    }, 0);
+  });
   chart.on('datazoom', function () {
     try {
       const ext = chart.getModel().getComponent('yAxis', 0).axis.scale.getExtent();
@@ -780,10 +850,10 @@ function bindYZoom(chart, yMax, yInt) {
     } catch (err) { /* 读不到区间就保持原刻度 */ }
   });
   chart.getDom().addEventListener('dblclick', function () {
-    lastIv = yInt;
+    lastIv = baseInt;
     chart.setOption({
-      dataZoom: [{ start: 0, end: 100 }, { startValue: 0, endValue: yMax }],
-      yAxis: { interval: yInt }
+      dataZoom: [{ start: 0, end: 100 }, { startValue: 0, endValue: baseMax }],
+      yAxis: { max: baseMax, interval: baseInt }
     });
   });
 }
@@ -802,7 +872,7 @@ function initTab(i) {
     dataZoom: [{ type: 'inside', xAxisIndex: 0, rangeMode: ['value', 'value'] }, ySlider(c.y1max)],
     series: mkSeries(c.panel1, colors)
   });
-  bindYZoom(ch1, c.y1max, c.y1int);
+  bindYZoom(ch1, c.panel1, 7, 1.12, null);
   list.push(ch1);
 
   const ch2 = echarts.init(document.getElementById('t' + i + 'c2'));
@@ -819,7 +889,7 @@ function initTab(i) {
                   label: { show: false }, data: [{ yAxis: 100 }] }
     })
   });
-  bindYZoom(ch2, c.y2max, c.y2int);
+  bindYZoom(ch2, c.panel2, 5, 1.06, 110);
   list.push(ch2);
   document.getElementById('t' + i + 'n2').textContent = '长期变化 TOP3: ' + c.top3_p2;
 
