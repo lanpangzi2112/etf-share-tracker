@@ -1,0 +1,19 @@
+# 统一按 LF 入库（2026-12-01 修正）
+#
+# 本仓库既有约定是 LF，不是 CRLF。用 git cat-file 读原始 blob 核对过 3fa2e20
+# （本次改动之前的远端版本），全部文本文件都是纯 LF：
+#   src/build_report.py          992 行    CRLF=0
+#   src/collect.py               444 行    CRLF=0
+#   data/meta/fund_names_em.csv  28105 行  CRLF=0
+#   docs/index.html              500 行    CRLF=0
+#   .github/workflows/daily.yml  73 行     CRLF=0
+#
+# 所以这里要的是「存 LF」，而不是只写 * -text（不转换、保留现状）。
+#
+# 为什么必须显式声明：本机系统级 core.autocrlf=true（PortableGit 自带），
+# 没有 .gitattributes 时 checkout 会把 LF 翻成 CRLF，下次提交又归一回去，
+# 同一文件在不同机器上来回翻转，diff 整片变成改写。
+#
+# text=auto 由 git 自行判定文本/二进制（parquet、png 不会被当文本处理）；
+# eol=lf 表示检出到工作区也是 LF，与仓库存储一致。
+* text=auto eol=lf
