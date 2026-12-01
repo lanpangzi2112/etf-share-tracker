@@ -3,3 +3,7 @@ __pycache__/
 .venv/
 venv/
 data/probe/
+
+# 派生缓存：可由 src/tools 重建，且价格/流通股本每天都变，
+# 入库只会让每次提交都多出一堆无人阅读的 diff
+data/holders/*_cache.json

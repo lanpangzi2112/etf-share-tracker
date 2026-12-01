@@ -1,0 +1,4613 @@
+[
+  {
+    "file": "gdyj_000039_mcp-tdx-connector-tdx_api_data-1796038678305-832009.txt",
+    "code": "000039",
+    "latest": "2026-09-30",
+    "float_shares": 2301407141,
+    "float_date": "2026-08-28",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一五零二二组合",
+        "fund": "yanglao",
+        "shares": 46176207,
+        "ratio": 2.006,
+        "ratio_basis": "2026-08-28",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000066_mcp-tdx-connector-tdx_api_data-1796038681319-e51253.txt",
+    "code": "000066",
+    "latest": "2026-09-30",
+    "float_shares": 3225589838,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零四组合",
+        "fund": "yanglao",
+        "shares": 16382488,
+        "ratio": 0.508,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000166_mcp-tdx-connector-tdx_api_data-1796038613975-8cb21d.txt",
+    "code": "000166",
+    "latest": "2026-09-30",
+    "float_shares": 22535507316,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 635215426,
+        "ratio": 2.819,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金投资有限责任公司",
+        "fund": "huijin",
+        "shares": 5020606527,
+        "ratio": 22.279,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000333_mcp-tdx-connector-tdx_api_data-1796038617862-cd057c.txt",
+    "code": "000333",
+    "latest": "2026-09-30",
+    "float_shares": 6869495420,
+    "float_date": "2026-07-20",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 141687696,
+        "ratio": 2.063,
+        "ratio_basis": "2026-07-20",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金资产管理有限责任公司",
+        "fund": "huijin",
+        "shares": 88260460,
+        "ratio": 1.285,
+        "ratio_basis": "2026-07-20",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000568_chatcmpl-tool-afcde8fc37c20a7c-d4691d7c.txt",
+    "code": "000568",
+    "latest": "2026-09-30",
+    "float_shares": 1471161037,
+    "float_date": "2026-09-28",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 22224821,
+        "ratio": 1.511,
+        "ratio_basis": "2026-09-28",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000651_chatcmpl-tool-9e9e554b36a0def4-94a65764.txt",
+    "code": "000651",
+    "latest": "2026-09-30",
+    "float_shares": 5512892991,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 71748207,
+        "ratio": 1.301,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000657_mcp-tdx-connector-tdx_api_data-1796038684827-63987b.txt",
+    "code": "000657",
+    "latest": "2026-09-30",
+    "float_shares": 1453452007,
+    "float_date": "2026-09-10",
+    "hits": [
+      {
+        "holder": "全国社保基金一一五组合",
+        "fund": "shebao",
+        "shares": 4891788,
+        "ratio": 0.337,
+        "ratio_basis": "2026-09-10",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金五零二组合",
+        "fund": "shebao",
+        "shares": 6800007,
+        "ratio": 0.468,
+        "ratio_basis": "2026-09-10",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二一零六组合",
+        "fund": "yanglao",
+        "shares": 5320100,
+        "ratio": 0.366,
+        "ratio_basis": "2026-09-10",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000739_mcp-tdx-connector-tdx_api_data-1796038689609-cad021.txt",
+    "code": "000739",
+    "latest": "2026-09-30",
+    "float_shares": 1157979723,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一零零一组合",
+        "fund": "yanglao",
+        "shares": 18900000,
+        "ratio": 1.632,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000811_mcp-tdx-connector-tdx_api_data-1796038693062-5b01e1.txt",
+    "code": "000811",
+    "latest": "2026-09-30",
+    "float_shares": 985180553,
+    "float_date": "2026-09-21",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零二组合",
+        "fund": "yanglao",
+        "shares": 6015920,
+        "ratio": 0.611,
+        "ratio_basis": "2026-09-21",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000848_mcp-tdx-connector-tdx_api_data-1796038697878-04ddc2.txt",
+    "code": "000848",
+    "latest": "2026-09-30",
+    "float_shares": 1010614074,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金六零四组合",
+        "fund": "shebao",
+        "shares": 15605600,
+        "ratio": 1.544,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一零零二组合",
+        "fund": "yanglao",
+        "shares": 7590099,
+        "ratio": 0.751,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000858_chatcmpl-tool-9e6f8c6c31e69cb7-9d226f2c.txt",
+    "code": "000858",
+    "latest": "2026-09-30",
+    "float_shares": 3881513391,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 62460815,
+        "ratio": 1.609,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000895_mcp-tdx-connector-tdx_api_data-1796038622448-27bad6.txt",
+    "code": "000895",
+    "latest": "2026-09-30",
+    "float_shares": 3464212167,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 31307526,
+        "ratio": 0.904,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金资产管理有限责任公司",
+        "fund": "huijin",
+        "shares": 30904989,
+        "ratio": 0.892,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000906_mcp-tdx-connector-tdx_api_data-1796038704492-142475.txt",
+    "code": "000906",
+    "latest": "2026-09-30",
+    "float_shares": 703701505,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一八零一组合",
+        "fund": "yanglao",
+        "shares": 3366300,
+        "ratio": 0.478,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000937_mcp-tdx-connector-tdx_api_data-1796038708896-65e6ed.txt",
+    "code": "000937",
+    "latest": "2026-09-30",
+    "float_shares": 3776733486,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零二组合",
+        "fund": "yanglao",
+        "shares": 10619520,
+        "ratio": 0.281,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000938_mcp-tdx-connector-tdx_api_data-1796038712184-923ec9.txt",
+    "code": "000938",
+    "latest": "2026-09-30",
+    "float_shares": 2860072674,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 9913534,
+        "ratio": 0.347,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000952_mcp-tdx-connector-tdx_api_data-1796038716083-21686f.txt",
+    "code": "000952",
+    "latest": "2026-09-30",
+    "float_shares": 343994535,
+    "float_date": "2026-07-17",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 2046940,
+        "ratio": 0.595,
+        "ratio_basis": "2026-07-17",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_000997_mcp-tdx-connector-tdx_api_data-1796038719863-8577c1.txt",
+    "code": "000997",
+    "latest": "2026-09-30",
+    "float_shares": 1007439381,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一六组合",
+        "fund": "shebao",
+        "shares": 5696677,
+        "ratio": 0.565,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 7271767,
+        "ratio": 0.722,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四零一组合",
+        "fund": "shebao",
+        "shares": 6301900,
+        "ratio": 0.626,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 7898713,
+        "ratio": 0.784,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_001280_chatcmpl-tool-9719750658a17678-8b4dcdfd.txt",
+    "code": "001280",
+    "latest": "2026-09-30",
+    "float_shares": 173727273,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "博时基金管理有限公司-社保基金划转三零零一组合",
+        "fund": "shebao",
+        "shares": 1766677,
+        "ratio": 1.017,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零四组合",
+        "fund": "yanglao",
+        "shares": 1782318,
+        "ratio": 1.026,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二一零一组合",
+        "fund": "yanglao",
+        "shares": 3046180,
+        "ratio": 1.753,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_001287_mcp-tdx-connector-tdx_api_data-1796038725824-70f7e8.txt",
+    "code": "001287",
+    "latest": "2026-09-30",
+    "float_shares": 759900097,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 17959451,
+        "ratio": 2.363,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 11403600,
+        "ratio": 1.501,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_001301_mcp-tdx-connector-tdx_api_data-1796038729037-6edafa.txt",
+    "code": "001301",
+    "latest": "2026-09-30",
+    "float_shares": 260125057,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "中信证券股份有限公司-社保基金17052组合",
+        "fund": "shebao",
+        "shares": 4379760,
+        "ratio": 1.684,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 3880030,
+        "ratio": 1.492,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四一八组合",
+        "fund": "shebao",
+        "shares": 9807736,
+        "ratio": 3.77,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 3192920,
+        "ratio": 1.227,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_001386_chatcmpl-tool-b069cd82d05cb956-d5e558b5.txt",
+    "code": "001386",
+    "latest": "2026-09-30",
+    "float_shares": 107542800,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一三零二组合",
+        "fund": "yanglao",
+        "shares": 754704,
+        "ratio": 0.702,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_001396_chatcmpl-tool-96671928bb83d88c-574bbe7c.txt",
+    "code": "001396",
+    "latest": "2026-09-30",
+    "float_shares": 22717440,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "博时基金管理有限公司-社保基金划转三零零一组合",
+        "fund": "shebao",
+        "shares": 524622,
+        "ratio": 2.309,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二一零一组合",
+        "fund": "yanglao",
+        "shares": 934145,
+        "ratio": 4.112,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_001914_mcp-tdx-connector-tdx_api_data-1796038738419-11b9a0.txt",
+    "code": "001914",
+    "latest": "2026-09-30",
+    "float_shares": 1053719483,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一零零三组合",
+        "fund": "yanglao",
+        "shares": 9000000,
+        "ratio": 0.854,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002037_mcp-tdx-connector-tdx_api_data-1796038741227-41bf8f.txt",
+    "code": "002037",
+    "latest": "2026-09-30",
+    "float_shares": 483883566,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 2186200,
+        "ratio": 0.452,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002044_mcp-tdx-connector-tdx_api_data-1796038744714-d9e21a.txt",
+    "code": "002044",
+    "latest": "2026-09-30",
+    "float_shares": 3874227627,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 118376171,
+        "ratio": 3.055,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 59158370,
+        "ratio": 1.527,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002046_mcp-tdx-connector-tdx_api_data-1796038748113-420ffc.txt",
+    "code": "002046",
+    "latest": "2026-09-30",
+    "float_shares": 535941836,
+    "float_date": "2026-09-28",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二一零六组合",
+        "fund": "yanglao",
+        "shares": 2733407,
+        "ratio": 0.51,
+        "ratio_basis": "2026-09-28",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002078_mcp-tdx-connector-tdx_api_data-1796038751784-caef74.txt",
+    "code": "002078",
+    "latest": "2026-09-30",
+    "float_shares": 2776577688,
+    "float_date": "2026-08-07",
+    "hits": [
+      {
+        "holder": "全国社保基金一零三组合",
+        "fund": "shebao",
+        "shares": 35000000,
+        "ratio": 1.261,
+        "ratio_basis": "2026-08-07",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一零九组合",
+        "fund": "shebao",
+        "shares": 14807209,
+        "ratio": 0.533,
+        "ratio_basis": "2026-08-07",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金六零四组合",
+        "fund": "shebao",
+        "shares": 40002706,
+        "ratio": 1.441,
+        "ratio_basis": "2026-08-07",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零一组合",
+        "fund": "yanglao",
+        "shares": 17596740,
+        "ratio": 0.634,
+        "ratio_basis": "2026-08-07",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002088_mcp-tdx-connector-tdx_api_data-1796038755581-717bf0.txt",
+    "code": "002088",
+    "latest": "2026-09-30",
+    "float_shares": 505964633,
+    "float_date": "2026-07-28",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一零零三组合",
+        "fund": "yanglao",
+        "shares": 2420000,
+        "ratio": 0.478,
+        "ratio_basis": "2026-07-28",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002114_mcp-tdx-connector-tdx_api_data-1796038758797-acb74e.txt",
+    "code": "002114",
+    "latest": "2026-09-30",
+    "float_shares": 323389342,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 2244500,
+        "ratio": 0.694,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002138_mcp-tdx-connector-tdx_api_data-1796038761970-5c6673.txt",
+    "code": "002138",
+    "latest": "2026-09-30",
+    "float_shares": 766344788,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 5730560,
+        "ratio": 0.748,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 6520729,
+        "ratio": 0.851,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002180_mcp-tdx-connector-tdx_api_data-1796038766498-2b894f.txt",
+    "code": "002180",
+    "latest": "2026-09-30",
+    "float_shares": 1376342694,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一八组合",
+        "fund": "shebao",
+        "shares": 45055452,
+        "ratio": 3.274,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 19122755,
+        "ratio": 1.389,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 26136109,
+        "ratio": 1.899,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002223_mcp-tdx-connector-tdx_api_data-1796038771437-89c9be.txt",
+    "code": "002223",
+    "latest": "2026-09-30",
+    "float_shares": 934463165,
+    "float_date": "2026-09-16",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 30805881,
+        "ratio": 3.297,
+        "ratio_basis": "2026-09-16",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零一组合",
+        "fund": "yanglao",
+        "shares": 10982750,
+        "ratio": 1.175,
+        "ratio_basis": "2026-09-16",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零九组合",
+        "fund": "yanglao",
+        "shares": 8584900,
+        "ratio": 0.919,
+        "ratio_basis": "2026-09-16",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 23110824,
+        "ratio": 2.473,
+        "ratio_basis": "2026-09-16",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002262_mcp-tdx-connector-tdx_api_data-1796038776490-1664ea.txt",
+    "code": "002262",
+    "latest": "2026-09-30",
+    "float_shares": 883776305,
+    "float_date": "2026-08-26",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 34130318,
+        "ratio": 3.862,
+        "ratio_basis": "2026-08-26",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 16410033,
+        "ratio": 1.857,
+        "ratio_basis": "2026-08-26",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 27233452,
+        "ratio": 3.081,
+        "ratio_basis": "2026-08-26",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002271_mcp-tdx-connector-tdx_api_data-1796038780441-f7e1f9.txt",
+    "code": "002271",
+    "latest": "2026-09-30",
+    "float_shares": 1950672787,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 40972402,
+        "ratio": 2.1,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四零三组合",
+        "fund": "shebao",
+        "shares": 26484387,
+        "ratio": 1.358,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 17571970,
+        "ratio": 0.901,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002272_mcp-tdx-connector-tdx_api_data-1796038783915-04345b.txt",
+    "code": "002272",
+    "latest": "2026-09-30",
+    "float_shares": 418930773,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金五零三组合",
+        "fund": "shebao",
+        "shares": 10000082,
+        "ratio": 2.387,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 4523000,
+        "ratio": 1.08,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零一组合",
+        "fund": "yanglao",
+        "shares": 8947300,
+        "ratio": 2.136,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 5157203,
+        "ratio": 1.231,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002294_mcp-tdx-connector-tdx_api_data-1796038787840-99bdd9.txt",
+    "code": "002294",
+    "latest": "2026-09-30",
+    "float_shares": 1114565736,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一四组合",
+        "fund": "shebao",
+        "shares": 10504200,
+        "ratio": 0.942,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零九组合",
+        "fund": "yanglao",
+        "shares": 8047400,
+        "ratio": 0.722,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002378_mcp-tdx-connector-tdx_api_data-1796039007539-37dcc0.txt",
+    "code": "002378",
+    "latest": "2026-09-30",
+    "float_shares": 1195897946,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零四组合",
+        "fund": "yanglao",
+        "shares": 3518340,
+        "ratio": 0.294,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002396_mcp-tdx-connector-tdx_api_data-1796039010484-3a6eaa.txt",
+    "code": "002396",
+    "latest": "2026-09-30",
+    "float_shares": 757415106,
+    "float_date": "2026-08-29",
+    "hits": [
+      {
+        "holder": "全国社保基金六零一组合",
+        "fund": "shebao",
+        "shares": 12152091,
+        "ratio": 1.604,
+        "ratio_basis": "2026-08-29",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 8411897,
+        "ratio": 1.111,
+        "ratio_basis": "2026-08-29",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 5870567,
+        "ratio": 0.775,
+        "ratio_basis": "2026-08-29",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002401_mcp-tdx-connector-tdx_api_data-1796039014185-606dde.txt",
+    "code": "002401",
+    "latest": "2026-09-30",
+    "float_shares": 371398485,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一六零五二组合",
+        "fund": "yanglao",
+        "shares": 3692100,
+        "ratio": 0.994,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002402_mcp-tdx-connector-tdx_api_data-1796039017588-f1a9e5.txt",
+    "code": "002402",
+    "latest": "2026-09-30",
+    "float_shares": 818478591,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金九零三组合",
+        "fund": "yanglao",
+        "shares": 2646700,
+        "ratio": 0.323,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002418_mcp-tdx-connector-tdx_api_data-1796039020412-e4caab.txt",
+    "code": "002418",
+    "latest": "2026-09-30",
+    "float_shares": 1136400000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 3427200,
+        "ratio": 0.302,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002440_mcp-tdx-connector-tdx_api_data-1796039024218-18b452.txt",
+    "code": "002440",
+    "latest": "2026-09-30",
+    "float_shares": 946355003,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 34405271,
+        "ratio": 3.636,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 37186094,
+        "ratio": 3.929,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002448_mcp-tdx-connector-tdx_api_data-1796039027584-067a2d.txt",
+    "code": "002448",
+    "latest": "2026-09-30",
+    "float_shares": 580509507,
+    "float_date": "2026-09-23",
+    "hits": [
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 3248400,
+        "ratio": 0.56,
+        "ratio_basis": "2026-09-23",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 3875800,
+        "ratio": 0.668,
+        "ratio_basis": "2026-09-23",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002469_mcp-tdx-connector-tdx_api_data-1796039031790-0d91cf.txt",
+    "code": "002469",
+    "latest": "2026-09-30",
+    "float_shares": 628984911,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "华夏基金管理有限公司-社保基金四二二组合",
+        "fund": "shebao",
+        "shares": 10219400,
+        "ratio": 1.625,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一零零六组合",
+        "fund": "yanglao",
+        "shares": 4434000,
+        "ratio": 0.705,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002475_mcp-tdx-connector-tdx_api_data-1796039035513-bf1972.txt",
+    "code": "002475",
+    "latest": "2026-09-30",
+    "float_shares": 7330065059,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 31317745,
+        "ratio": 0.427,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002483_mcp-tdx-connector-tdx_api_data-1796039040068-6e7f91.txt",
+    "code": "002483",
+    "latest": "2026-09-30",
+    "float_shares": 885250799,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 5554340,
+        "ratio": 0.627,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002517_mcp-tdx-connector-tdx_api_data-1796039044349-c8a35e.txt",
+    "code": "002517",
+    "latest": "2026-11-23",
+    "float_shares": 1879241673,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零四组合",
+        "fund": "yanglao",
+        "shares": 16513233,
+        "ratio": 0.879,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002531_mcp-tdx-connector-tdx_api_data-1796039048373-559dda.txt",
+    "code": "002531",
+    "latest": "2026-09-30",
+    "float_shares": 1786868599,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一九零六组合",
+        "fund": "yanglao",
+        "shares": 6649889,
+        "ratio": 0.372,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002568_mcp-tdx-connector-tdx_api_data-1796039052278-dc84e5.txt",
+    "code": "002568",
+    "latest": "2026-09-30",
+    "float_shares": 755898069,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零二组合",
+        "fund": "shebao",
+        "shares": 14818700,
+        "ratio": 1.96,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 20779504,
+        "ratio": 2.749,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002572_mcp-tdx-connector-tdx_api_data-1796039057491-c02270.txt",
+    "code": "002572",
+    "latest": "2026-09-30",
+    "float_shares": 729247004,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 10626286,
+        "ratio": 1.457,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002595_mcp-tdx-connector-tdx_api_data-1796039061749-8f3f4f.txt",
+    "code": "002595",
+    "latest": "2026-09-30",
+    "float_shares": 1152118323,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一四组合",
+        "fund": "shebao",
+        "shares": 22473865,
+        "ratio": 1.951,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一五零一二组合",
+        "fund": "yanglao",
+        "shares": 13134013,
+        "ratio": 1.14,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002624_mcp-tdx-connector-tdx_api_data-1796039065889-fc70d8.txt",
+    "code": "002624",
+    "latest": "2026-09-30",
+    "float_shares": 1827733041,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零五组合",
+        "fund": "yanglao",
+        "shares": 9328500,
+        "ratio": 0.51,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002637_mcp-tdx-connector-tdx_api_data-1796039069956-157ebe.txt",
+    "code": "002637",
+    "latest": "2026-09-30",
+    "float_shares": 464770890,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零二组合",
+        "fund": "yanglao",
+        "shares": 2376900,
+        "ratio": 0.511,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002648_mcp-tdx-connector-tdx_api_data-1796039074431-60211b.txt",
+    "code": "002648",
+    "latest": "2026-09-30",
+    "float_shares": 3366482485,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 19621444,
+        "ratio": 0.583,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 22643929,
+        "ratio": 0.673,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002697_mcp-tdx-connector-tdx_api_data-1796039079487-43bda5.txt",
+    "code": "002697",
+    "latest": "2026-09-30",
+    "float_shares": 1148092375,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 15400020,
+        "ratio": 1.341,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一零零二组合",
+        "fund": "yanglao",
+        "shares": 11700000,
+        "ratio": 1.019,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002746_mcp-tdx-connector-tdx_api_data-1796039084320-14aea0.txt",
+    "code": "002746",
+    "latest": "2026-09-30",
+    "float_shares": 709676227,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 15990000,
+        "ratio": 2.253,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一零零二组合",
+        "fund": "yanglao",
+        "shares": 8310000,
+        "ratio": 1.171,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "招商基金管理有限公司-社保基金1903组合",
+        "fund": "shebao",
+        "shares": 7351300,
+        "ratio": 1.036,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002752_mcp-tdx-connector-tdx_api_data-1796039088026-03b7d4.txt",
+    "code": "002752",
+    "latest": "2026-09-30",
+    "float_shares": 975526819,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一九零六组合",
+        "fund": "yanglao",
+        "shares": 5277000,
+        "ratio": 0.541,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002772_mcp-tdx-connector-tdx_api_data-1796039091771-de496b.txt",
+    "code": "002772",
+    "latest": "2026-09-30",
+    "float_shares": 371636627,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金九零三组合",
+        "fund": "yanglao",
+        "shares": 2781400,
+        "ratio": 0.748,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002810_mcp-tdx-connector-tdx_api_data-1796039095624-3584cd.txt",
+    "code": "002810",
+    "latest": "2026-09-30",
+    "float_shares": 323110766,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一九零四组合",
+        "fund": "yanglao",
+        "shares": 3627125,
+        "ratio": 1.123,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002831_mcp-tdx-connector-tdx_api_data-1796039099249-73e02d.txt",
+    "code": "002831",
+    "latest": "2026-10-19",
+    "float_shares": 714221966,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一四组合",
+        "fund": "shebao",
+        "shares": 18522185,
+        "ratio": 2.593,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金五零二组合",
+        "fund": "shebao",
+        "shares": 18145598,
+        "ratio": 2.541,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一九零九组合",
+        "fund": "yanglao",
+        "shares": 5594369,
+        "ratio": 0.783,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二一零八组合",
+        "fund": "yanglao",
+        "shares": 8247533,
+        "ratio": 1.155,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002833_mcp-tdx-connector-tdx_api_data-1796039102172-9d4f87.txt",
+    "code": "002833",
+    "latest": "2026-09-30",
+    "float_shares": 293066608,
+    "float_date": "2026-07-10",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 2770576,
+        "ratio": 0.945,
+        "ratio_basis": "2026-07-10",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002897_mcp-tdx-connector-tdx_api_data-1796039134097-c7087a.txt",
+    "code": "002897",
+    "latest": "2026-09-30",
+    "float_shares": 184358188,
+    "float_date": "2026-09-10",
+    "hits": [
+      {
+        "holder": "全国社保基金一零七组合",
+        "fund": "shebao",
+        "shares": 1763335,
+        "ratio": 0.956,
+        "ratio_basis": "2026-09-10",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 1019300,
+        "ratio": 0.553,
+        "ratio_basis": "2026-09-10",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 1283300,
+        "ratio": 0.696,
+        "ratio_basis": "2026-09-10",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002943_mcp-tdx-connector-tdx_api_data-1796039138762-dded0e.txt",
+    "code": "002943",
+    "latest": "2026-11-20",
+    "float_shares": 188852220,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金五零三组合",
+        "fund": "shebao",
+        "shares": 4500000,
+        "ratio": 2.383,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四零四组合",
+        "fund": "shebao",
+        "shares": 3785180,
+        "ratio": 2.004,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零三组合",
+        "fund": "yanglao",
+        "shares": 5860371,
+        "ratio": 3.103,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金六零零八组合",
+        "fund": "yanglao",
+        "shares": 2730462,
+        "ratio": 1.446,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_002980_mcp-tdx-connector-tdx_api_data-1796039143444-dec8b7.txt",
+    "code": "002980",
+    "latest": "2026-09-30",
+    "float_shares": 101286819,
+    "float_date": "2026-08-07",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一六零二二组合",
+        "fund": "yanglao",
+        "shares": 1000000,
+        "ratio": 0.987,
+        "ratio_basis": "2026-08-07",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_003010_mcp-tdx-connector-tdx_api_data-1796039146563-bd58f5.txt",
+    "code": "003010",
+    "latest": "2026-09-30",
+    "float_shares": 226142181,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一六组合",
+        "fund": "shebao",
+        "shares": 3036215,
+        "ratio": 1.343,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 13767867,
+        "ratio": 6.088,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_003022_mcp-tdx-connector-tdx_api_data-1796039149722-630d53.txt",
+    "code": "003022",
+    "latest": "2026-09-30",
+    "float_shares": 1334431825,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金九零三组合",
+        "fund": "yanglao",
+        "shares": 2069900,
+        "ratio": 0.155,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300012_mcp-tdx-connector-tdx_api_data-1796039152679-7d74f2.txt",
+    "code": "300012",
+    "latest": "2026-09-30",
+    "float_shares": 1431945938,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金六零二组合",
+        "fund": "shebao",
+        "shares": 14361100,
+        "ratio": 1.003,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零五二组合",
+        "fund": "yanglao",
+        "shares": 14136443,
+        "ratio": 0.987,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300078_mcp-tdx-connector-tdx_api_data-1796039159081-c81559.txt",
+    "code": "300078",
+    "latest": "2026-09-30",
+    "float_shares": 1113367148,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 5432900,
+        "ratio": 0.488,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300115_mcp-tdx-connector-tdx_api_data-1796039162676-1df05f.txt",
+    "code": "300115",
+    "latest": "2026-09-30",
+    "float_shares": 1357397229,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零四组合",
+        "fund": "shebao",
+        "shares": 21177040,
+        "ratio": 1.56,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一九零七组合",
+        "fund": "yanglao",
+        "shares": 4994414,
+        "ratio": 0.368,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300188_mcp-tdx-connector-tdx_api_data-1796039166202-ccb1f7.txt",
+    "code": "300188",
+    "latest": "2026-09-30",
+    "float_shares": 855508590,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一六零五二组合",
+        "fund": "yanglao",
+        "shares": 4239996,
+        "ratio": 0.496,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300207_mcp-tdx-connector-tdx_api_data-1796039169874-4b4c99.txt",
+    "code": "300207",
+    "latest": "2026-09-30",
+    "float_shares": 1713925731,
+    "float_date": "2026-07-08",
+    "hits": [
+      {
+        "holder": "全国社保基金一一五组合",
+        "fund": "shebao",
+        "shares": 12526900,
+        "ratio": 0.731,
+        "ratio_basis": "2026-07-08",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零九组合",
+        "fund": "yanglao",
+        "shares": 13733609,
+        "ratio": 0.801,
+        "ratio_basis": "2026-07-08",
+        "category": "社保"
+      },
+      {
+        "holder": "广发基金管理有限公司-社保基金四二零组合",
+        "fund": "shebao",
+        "shares": 12298300,
+        "ratio": 0.718,
+        "ratio_basis": "2026-07-08",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300236_mcp-tdx-connector-tdx_api_data-1796039173160-e6bce0.txt",
+    "code": "300236",
+    "latest": "2026-09-30",
+    "float_shares": 278699106,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 9227909,
+        "ratio": 3.311,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 9595650,
+        "ratio": 3.443,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300260_mcp-tdx-connector-tdx_api_data-1796039177261-92d7b0.txt",
+    "code": "300260",
+    "latest": "2026-09-30",
+    "float_shares": 287393540,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一六组合",
+        "fund": "shebao",
+        "shares": 2160700,
+        "ratio": 0.752,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 1629500,
+        "ratio": 0.567,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 4084720,
+        "ratio": 1.421,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300304_mcp-tdx-connector-tdx_api_data-1796039181090-38b8b4.txt",
+    "code": "300304",
+    "latest": "2026-09-30",
+    "float_shares": 852543934,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一九零三组合",
+        "fund": "yanglao",
+        "shares": 5823387,
+        "ratio": 0.683,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300327_mcp-tdx-connector-tdx_api_data-1796039184585-16752c.txt",
+    "code": "300327",
+    "latest": "2026-09-30",
+    "float_shares": 338810277,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金五零一组合",
+        "fund": "shebao",
+        "shares": 5764243,
+        "ratio": 1.701,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一九零一组合",
+        "fund": "yanglao",
+        "shares": 3419771,
+        "ratio": 1.009,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300357_mcp-tdx-connector-tdx_api_data-1796039188221-500ba1.txt",
+    "code": "300357",
+    "latest": "2026-09-30",
+    "float_shares": 485414205,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 3358164,
+        "ratio": 0.692,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300436_mcp-tdx-connector-tdx_api_data-1796039191942-6a48fc.txt",
+    "code": "300436",
+    "latest": "2026-09-30",
+    "float_shares": 136723469,
+    "float_date": "2026-09-03",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零九组合",
+        "fund": "yanglao",
+        "shares": 1258900,
+        "ratio": 0.921,
+        "ratio_basis": "2026-09-03",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300470_mcp-tdx-connector-tdx_api_data-1796039195978-5ffc98.txt",
+    "code": "300470",
+    "latest": "2026-09-30",
+    "float_shares": 197334685,
+    "float_date": "2026-07-13",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 7400099,
+        "ratio": 3.75,
+        "ratio_basis": "2026-07-13",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 1557169,
+        "ratio": 0.789,
+        "ratio_basis": "2026-07-13",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300475_mcp-tdx-connector-tdx_api_data-1796039199318-d1ad12.txt",
+    "code": "300475",
+    "latest": "2026-09-30",
+    "float_shares": 448497141,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 6501386,
+        "ratio": 1.45,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300487_mcp-tdx-connector-tdx_api_data-1796039203352-5e6a72.txt",
+    "code": "300487",
+    "latest": "2026-09-30",
+    "float_shares": 308024558,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一二组合",
+        "fund": "shebao",
+        "shares": 6899781,
+        "ratio": 2.24,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零二二组合",
+        "fund": "yanglao",
+        "shares": 20015350,
+        "ratio": 6.498,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300577_mcp-tdx-connector-tdx_api_data-1796039207017-f4bb10.txt",
+    "code": "300577",
+    "latest": "2026-09-30",
+    "float_shares": 142570241,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 5527935,
+        "ratio": 3.877,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 6462846,
+        "ratio": 4.533,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300584_mcp-tdx-connector-tdx_api_data-1796039210143-6bb355.txt",
+    "code": "300584",
+    "latest": "2026-09-30",
+    "float_shares": 82131521,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零一组合",
+        "fund": "yanglao",
+        "shares": 251900,
+        "ratio": 0.307,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300612_mcp-tdx-connector-tdx_api_data-1796039213431-8d9bbe.txt",
+    "code": "300612",
+    "latest": "2026-09-30",
+    "float_shares": 182044746,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 1223500,
+        "ratio": 0.672,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300677_mcp-tdx-connector-tdx_api_data-1796039217972-3da08a.txt",
+    "code": "300677",
+    "latest": "2026-09-30",
+    "float_shares": 465612527,
+    "float_date": "2026-08-20",
+    "hits": [
+      {
+        "holder": "全国社保基金一一五组合",
+        "fund": "shebao",
+        "shares": 5230987,
+        "ratio": 1.123,
+        "ratio_basis": "2026-08-20",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一五零二二组合",
+        "fund": "yanglao",
+        "shares": 4605160,
+        "ratio": 0.989,
+        "ratio_basis": "2026-08-20",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零八组合",
+        "fund": "yanglao",
+        "shares": 3556586,
+        "ratio": 0.764,
+        "ratio_basis": "2026-08-20",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300679_mcp-tdx-connector-tdx_api_data-1796039222327-5893c1.txt",
+    "code": "300679",
+    "latest": "2026-09-30",
+    "float_shares": 359471763,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四零四组合",
+        "fund": "shebao",
+        "shares": 2443853,
+        "ratio": 0.68,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零三组合",
+        "fund": "yanglao",
+        "shares": 2317211,
+        "ratio": 0.645,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "汇添富基金管理股份有限公司-社保基金17022组合",
+        "fund": "shebao",
+        "shares": 8103256,
+        "ratio": 2.254,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300760_mcp-tdx-connector-tdx_api_data-1796039256324-f094fd.txt",
+    "code": "300760",
+    "latest": "2026-09-30",
+    "float_shares": 1210662145,
+    "float_date": "2026-08-07",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 4663260,
+        "ratio": 0.385,
+        "ratio_basis": "2026-08-07",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 5118582,
+        "ratio": 0.423,
+        "ratio_basis": "2026-08-07",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300765_mcp-tdx-connector-tdx_api_data-1796039259720-a7b681.txt",
+    "code": "300765",
+    "latest": "2026-09-30",
+    "float_shares": 1404592944,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零四组合",
+        "fund": "yanglao",
+        "shares": 13031400,
+        "ratio": 0.928,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300772_mcp-tdx-connector-tdx_api_data-1796039263393-a10060.txt",
+    "code": "300772",
+    "latest": "2026-09-30",
+    "float_shares": 697965622,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 5768258,
+        "ratio": 0.826,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零七组合",
+        "fund": "yanglao",
+        "shares": 6706203,
+        "ratio": 0.961,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300783_mcp-tdx-connector-tdx_api_data-1796039267214-3f9d8b.txt",
+    "code": "300783",
+    "latest": "2026-09-30",
+    "float_shares": 280282400,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零七组合",
+        "fund": "shebao",
+        "shares": 2879100,
+        "ratio": 1.027,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 6500000,
+        "ratio": 2.319,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300835_mcp-tdx-connector-tdx_api_data-1796039271179-aef76e.txt",
+    "code": "300835",
+    "latest": "2026-09-30",
+    "float_shares": 83575423,
+    "float_date": "2026-07-13",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一九零四组合",
+        "fund": "yanglao",
+        "shares": 2087290,
+        "ratio": 2.497,
+        "ratio_basis": "2026-07-13",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300857_mcp-tdx-connector-tdx_api_data-1796039274290-0eef5e.txt",
+    "code": "300857",
+    "latest": "2026-09-30",
+    "float_shares": 484891668,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 2399733,
+        "ratio": 0.495,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300910_mcp-tdx-connector-tdx_api_data-1796039277555-aa5673.txt",
+    "code": "300910",
+    "latest": "2026-11-20",
+    "float_shares": 268276110,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四零六组合",
+        "fund": "shebao",
+        "shares": 5622141,
+        "ratio": 2.096,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 3642099,
+        "ratio": 1.358,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零七组合",
+        "fund": "yanglao",
+        "shares": 4392070,
+        "ratio": 1.637,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 4938575,
+        "ratio": 1.841,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300952_mcp-tdx-connector-tdx_api_data-1796039280913-1d1458.txt",
+    "code": "300952",
+    "latest": "2026-09-30",
+    "float_shares": 148578225,
+    "float_date": "2026-09-10",
+    "hits": [
+      {
+        "holder": "基本养老保险基金九零三组合",
+        "fund": "yanglao",
+        "shares": 1291460,
+        "ratio": 0.869,
+        "ratio_basis": "2026-09-10",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300959_mcp-tdx-connector-tdx_api_data-1796039284694-59d2fb.txt",
+    "code": "300959",
+    "latest": "2026-09-30",
+    "float_shares": 59338113,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零一组合",
+        "fund": "yanglao",
+        "shares": 555600,
+        "ratio": 0.936,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_300969_mcp-tdx-connector-tdx_api_data-1796039288817-6af959.txt",
+    "code": "300969",
+    "latest": "2026-09-30",
+    "float_shares": 78275301,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一二组合",
+        "fund": "shebao",
+        "shares": 900302,
+        "ratio": 1.15,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一零四组合",
+        "fund": "shebao",
+        "shares": 1426098,
+        "ratio": 1.822,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一九零七组合",
+        "fund": "yanglao",
+        "shares": 804367,
+        "ratio": 1.028,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301013_mcp-tdx-connector-tdx_api_data-1796039294152-797380.txt",
+    "code": "301013",
+    "latest": "2026-09-30",
+    "float_shares": 189241638,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "华夏基金管理有限公司-社保基金四二二组合",
+        "fund": "shebao",
+        "shares": 1545700,
+        "ratio": 0.817,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一九零四组合",
+        "fund": "yanglao",
+        "shares": 7781890,
+        "ratio": 4.112,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零一组合",
+        "fund": "yanglao",
+        "shares": 2586500,
+        "ratio": 1.367,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301068_mcp-tdx-connector-tdx_api_data-1796039298722-c7044a.txt",
+    "code": "301068",
+    "latest": "2026-09-30",
+    "float_shares": 100321525,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二一零八组合",
+        "fund": "yanglao",
+        "shares": 4862350,
+        "ratio": 4.847,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金划转三零零八组合",
+        "fund": "shebao",
+        "shares": 3102632,
+        "ratio": 3.093,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301087_mcp-tdx-connector-tdx_api_data-1796039302164-89d82b.txt",
+    "code": "301087",
+    "latest": "2026-09-30",
+    "float_shares": 193991270,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二一零一组合",
+        "fund": "yanglao",
+        "shares": 2880365,
+        "ratio": 1.485,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301110_mcp-tdx-connector-tdx_api_data-1796039305260-fc948b.txt",
+    "code": "301110",
+    "latest": "2026-09-30",
+    "float_shares": 91032271,
+    "float_date": "2026-09-14",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 6338559,
+        "ratio": 6.963,
+        "ratio_basis": "2026-09-14",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301162_mcp-tdx-connector-tdx_api_data-1796039309344-068988.txt",
+    "code": "301162",
+    "latest": "2026-09-30",
+    "float_shares": 121218016,
+    "float_date": "2026-08-27",
+    "hits": [
+      {
+        "holder": "国泰基金管理有限公司-社保基金2103组合",
+        "fund": "shebao",
+        "shares": 2593470,
+        "ratio": 2.14,
+        "ratio_basis": "2026-08-27",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二一零一组合",
+        "fund": "yanglao",
+        "shares": 2575787,
+        "ratio": 2.125,
+        "ratio_basis": "2026-08-27",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301227_mcp-tdx-connector-tdx_api_data-1796039312461-d95976.txt",
+    "code": "301227",
+    "latest": "2026-09-30",
+    "float_shares": 73908437,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 470700,
+        "ratio": 0.637,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301291_mcp-tdx-connector-tdx_api_data-1796039317311-4ef24a.txt",
+    "code": "301291",
+    "latest": "2026-09-30",
+    "float_shares": 166309433,
+    "float_date": "2026-07-03",
+    "hits": [
+      {
+        "holder": "全国社保基金四零六组合",
+        "fund": "shebao",
+        "shares": 3969800,
+        "ratio": 2.387,
+        "ratio_basis": "2026-07-03",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 10993330,
+        "ratio": 6.61,
+        "ratio_basis": "2026-07-03",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 3633344,
+        "ratio": 2.185,
+        "ratio_basis": "2026-07-03",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301295_mcp-tdx-connector-tdx_api_data-1796039320327-dd268c.txt",
+    "code": "301295",
+    "latest": "2026-09-30",
+    "float_shares": 29400000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金九零三组合",
+        "fund": "yanglao",
+        "shares": 582200,
+        "ratio": 1.98,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301333_mcp-tdx-connector-tdx_api_data-1796039323446-ab989f.txt",
+    "code": "301333",
+    "latest": "2026-09-30",
+    "float_shares": 96458474,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 4698790,
+        "ratio": 4.871,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零五二组合",
+        "fund": "yanglao",
+        "shares": 1405958,
+        "ratio": 1.458,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301392_mcp-tdx-connector-tdx_api_data-1796039326756-d2935f.txt",
+    "code": "301392",
+    "latest": "2026-09-30",
+    "float_shares": 40795911,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金五零一组合",
+        "fund": "shebao",
+        "shares": 669369,
+        "ratio": 1.641,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零一组合",
+        "fund": "yanglao",
+        "shares": 1027400,
+        "ratio": 2.518,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301396_mcp-tdx-connector-tdx_api_data-1796039330097-1837bb.txt",
+    "code": "301396",
+    "latest": "2026-11-23",
+    "float_shares": 141506795,
+    "float_date": "2026-08-05",
+    "hits": [
+      {
+        "holder": "全国社保基金四零四组合",
+        "fund": "shebao",
+        "shares": 1130992,
+        "ratio": 0.799,
+        "ratio_basis": "2026-08-05",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零三组合",
+        "fund": "yanglao",
+        "shares": 1109373,
+        "ratio": 0.784,
+        "ratio_basis": "2026-08-05",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301567_mcp-tdx-connector-tdx_api_data-1796039334465-2f68bf.txt",
+    "code": "301567",
+    "latest": "2026-09-30",
+    "float_shares": 21239850,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金九零三组合",
+        "fund": "yanglao",
+        "shares": 161600,
+        "ratio": 0.761,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301580_mcp-tdx-connector-tdx_api_data-1796039337712-13bc78.txt",
+    "code": "301580",
+    "latest": "2026-09-30",
+    "float_shares": 100823788,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 899440,
+        "ratio": 0.892,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301603_mcp-tdx-connector-tdx_api_data-1796039341845-bf57b2.txt",
+    "code": "301603",
+    "latest": "2026-09-30",
+    "float_shares": 37732500,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二一零六组合",
+        "fund": "yanglao",
+        "shares": 406400,
+        "ratio": 1.077,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一一八组合",
+        "fund": "shebao",
+        "shares": 568591,
+        "ratio": 1.507,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_301717_mcp-tdx-connector-tdx_api_data-301717.txt",
+    "code": "301717",
+    "latest": "2026-09-30",
+    "float_shares": 17426366,
+    "float_date": "2026-08-11",
+    "hits": [
+      {
+        "holder": "全国社保基金一一八组合",
+        "fund": "shebao",
+        "shares": 262026,
+        "ratio": 1.504,
+        "ratio_basis": "2026-08-11",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零四组合",
+        "fund": "yanglao",
+        "shares": 314200,
+        "ratio": 1.803,
+        "ratio_basis": "2026-08-11",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600033_mcp-tdx-connector-tdx_api_data-1796039349717-abaec9.txt",
+    "code": "600033",
+    "latest": "2026-09-30",
+    "float_shares": 2744400000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 28450014,
+        "ratio": 1.037,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一零零二组合",
+        "fund": "yanglao",
+        "shares": 18750000,
+        "ratio": 0.683,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600054_mcp-tdx-connector-tdx_api_data-1796039353789-a9a4ad.txt",
+    "code": "600054",
+    "latest": "2026-09-30",
+    "float_shares": 513300000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一六组合",
+        "fund": "shebao",
+        "shares": 6266756,
+        "ratio": 1.221,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 7710000,
+        "ratio": 1.502,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二一零六组合",
+        "fund": "yanglao",
+        "shares": 3176300,
+        "ratio": 0.619,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600153_mcp-tdx-connector-tdx_api_data-1796039358256-886cf3.txt",
+    "code": "600153",
+    "latest": "2026-09-30",
+    "float_shares": 2899538551,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中信证券股份有限公司-社保基金1106组合",
+        "fund": "shebao",
+        "shares": 24603700,
+        "ratio": 0.849,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一零七组合",
+        "fund": "shebao",
+        "shares": 39744620,
+        "ratio": 1.371,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金六零四组合",
+        "fund": "shebao",
+        "shares": 55789413,
+        "ratio": 1.924,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一零零三组合",
+        "fund": "yanglao",
+        "shares": 57522042,
+        "ratio": 1.984,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600177_chatcmpl-tool-921816da5324b209-67e82ac7.txt",
+    "code": "600177",
+    "latest": "2026-09-30",
+    "float_shares": 4503441933,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 251131792,
+        "ratio": 5.576,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600219_chatcmpl-tool-800510d73e9925bc-265593d4.txt",
+    "code": "600219",
+    "latest": "2026-09-30",
+    "float_shares": 11483701559,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 589263806,
+        "ratio": 5.131,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "全国社保基金一一四组合",
+        "fund": "shebao",
+        "shares": 130000000,
+        "ratio": 1.132,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600233_mcp-tdx-connector-tdx_api_data-1796039362641-5368cf.txt",
+    "code": "600233",
+    "latest": "2026-09-30",
+    "float_shares": 3425212338,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 57000085,
+        "ratio": 1.664,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 48295691,
+        "ratio": 1.41,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600258_mcp-tdx-connector-tdx_api_data-1796039367445-8e1b6d.txt",
+    "code": "600258",
+    "latest": "2026-09-30",
+    "float_shares": 1116603126,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一零组合",
+        "fund": "shebao",
+        "shares": 12364140,
+        "ratio": 1.107,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 28382400,
+        "ratio": 2.542,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600259_mcp-tdx-connector-tdx_api_data-1796039438297-c29af6.txt",
+    "code": "600259",
+    "latest": "2026-09-30",
+    "float_shares": 336435910,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金六零二组合",
+        "fund": "shebao",
+        "shares": 2238226,
+        "ratio": 0.665,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零四组合",
+        "fund": "yanglao",
+        "shares": 3429000,
+        "ratio": 1.019,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600298_mcp-tdx-connector-tdx_api_data-1796039442578-3b2eaa.txt",
+    "code": "600298",
+    "latest": "2026-09-30",
+    "float_shares": 860652101,
+    "float_date": "2026-09-09",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零一组合",
+        "fund": "yanglao",
+        "shares": 8495652,
+        "ratio": 0.987,
+        "ratio_basis": "2026-09-09",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 6372300,
+        "ratio": 0.74,
+        "ratio_basis": "2026-09-09",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600323_mcp-tdx-connector-tdx_api_data-1796039446178-f52d24.txt",
+    "code": "600323",
+    "latest": "2026-09-30",
+    "float_shares": 815347146,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一零组合",
+        "fund": "shebao",
+        "shares": 8006900,
+        "ratio": 0.982,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 14258259,
+        "ratio": 1.749,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 12019585,
+        "ratio": 1.474,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600352_mcp-tdx-connector-tdx_api_data-1796039450453-63ed4e.txt",
+    "code": "600352",
+    "latest": "2026-09-30",
+    "float_shares": 3253331860,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 105432140,
+        "ratio": 3.241,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 89841066,
+        "ratio": 2.762,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600389_mcp-tdx-connector-tdx_api_data-1796039453813-253db5.txt",
+    "code": "600389",
+    "latest": "2026-09-30",
+    "float_shares": 430650000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一零组合",
+        "fund": "shebao",
+        "shares": 6940080,
+        "ratio": 1.612,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 5061518,
+        "ratio": 1.175,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 7589780,
+        "ratio": 1.762,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600419_mcp-tdx-connector-tdx_api_data-1796039457943-9c90b3.txt",
+    "code": "600419",
+    "latest": "2026-09-30",
+    "float_shares": 315517860,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零七组合",
+        "fund": "shebao",
+        "shares": 6543594,
+        "ratio": 2.074,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金六零零六组合",
+        "fund": "yanglao",
+        "shares": 1926600,
+        "ratio": 0.611,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600426_mcp-tdx-connector-tdx_api_data-1796039462264-045c1d.txt",
+    "code": "600426",
+    "latest": "2026-09-30",
+    "float_shares": 2749943015,
+    "float_date": "2026-09-23",
+    "hits": [
+      {
+        "holder": "全国社保基金一零六组合",
+        "fund": "shebao",
+        "shares": 69152145,
+        "ratio": 2.515,
+        "ratio_basis": "2026-09-23",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零七组合",
+        "fund": "yanglao",
+        "shares": 16603564,
+        "ratio": 0.604,
+        "ratio_basis": "2026-09-23",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600452_mcp-tdx-connector-tdx_api_data-1796039465657-c55c6f.txt",
+    "code": "600452",
+    "latest": "2026-09-30",
+    "float_shares": 1536541654,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零一组合",
+        "fund": "yanglao",
+        "shares": 8050223,
+        "ratio": 0.524,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600456_mcp-tdx-connector-tdx_api_data-1796039469484-12f11f.txt",
+    "code": "600456",
+    "latest": "2026-09-30",
+    "float_shares": 477777539,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二一零七组合",
+        "fund": "yanglao",
+        "shares": 1200000,
+        "ratio": 0.251,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600486_mcp-tdx-connector-tdx_api_data-1796039472806-249d09.txt",
+    "code": "600486",
+    "latest": "2026-09-30",
+    "float_shares": 404111938,
+    "float_date": "2026-07-02",
+    "hits": [
+      {
+        "holder": "全国社保基金一零六组合",
+        "fund": "shebao",
+        "shares": 15635246,
+        "ratio": 3.869,
+        "ratio_basis": "2026-07-02",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零七组合",
+        "fund": "yanglao",
+        "shares": 5648175,
+        "ratio": 1.398,
+        "ratio_basis": "2026-07-02",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600511_mcp-tdx-connector-tdx_api_data-1796039477097-399003.txt",
+    "code": "600511",
+    "latest": "2026-09-30",
+    "float_shares": 553346424,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 22876101,
+        "ratio": 4.134,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 20154775,
+        "ratio": 3.642,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600598_mcp-tdx-connector-tdx_api_data-1796039480525-badc4c.txt",
+    "code": "600598",
+    "latest": "2026-09-30",
+    "float_shares": 1777679909,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零一组合",
+        "fund": "yanglao",
+        "shares": 5788500,
+        "ratio": 0.326,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600741_mcp-tdx-connector-tdx_api_data-1796039484662-dfad12.txt",
+    "code": "600741",
+    "latest": "2026-09-30",
+    "float_shares": 3152723984,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 17465372,
+        "ratio": 0.554,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四零一组合",
+        "fund": "shebao",
+        "shares": 17656162,
+        "ratio": 0.56,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 17610370,
+        "ratio": 0.559,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600761_mcp-tdx-connector-tdx_api_data-1796039487827-526e5a.txt",
+    "code": "600761",
+    "latest": "2026-09-30",
+    "float_shares": 890692761,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 31579094,
+        "ratio": 3.545,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 22495641,
+        "ratio": 2.526,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600791_mcp-tdx-connector-tdx_api_data-1796039492045-be1351.txt",
+    "code": "600791",
+    "latest": "2026-09-30",
+    "float_shares": 452313696,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 2163600,
+        "ratio": 0.478,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600795_chatcmpl-tool-a11db302f89fff49-424905e2.txt",
+    "code": "600795",
+    "latest": "2026-09-30",
+    "float_shares": 17835619082,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 896934967,
+        "ratio": 5.029,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600820_mcp-tdx-connector-tdx_api_data-1796039495490-8cb6d5.txt",
+    "code": "600820",
+    "latest": "2026-09-30",
+    "float_shares": 3144096094,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 38880000,
+        "ratio": 1.237,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一零零二组合",
+        "fund": "yanglao",
+        "shares": 17340000,
+        "ratio": 0.552,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600885_mcp-tdx-connector-tdx_api_data-1796039499441-6cd864.txt",
+    "code": "600885",
+    "latest": "2026-09-30",
+    "float_shares": 1547594313,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一零零一组合",
+        "fund": "yanglao",
+        "shares": 12699942,
+        "ratio": 0.821,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600968_mcp-tdx-connector-tdx_api_data-1796039502657-a6ac40.txt",
+    "code": "600968",
+    "latest": "2026-09-30",
+    "float_shares": 10165104199,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 56194900,
+        "ratio": 0.553,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一五零三一组合",
+        "fund": "yanglao",
+        "shares": 14187100,
+        "ratio": 0.14,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一五零三二组合",
+        "fund": "yanglao",
+        "shares": 12774300,
+        "ratio": 0.126,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 58875000,
+        "ratio": 0.579,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600971_mcp-tdx-connector-tdx_api_data-1796039506545-295c93.txt",
+    "code": "600971",
+    "latest": "2026-09-30",
+    "float_shares": 1200004884,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一零零三组合",
+        "fund": "yanglao",
+        "shares": 8500072,
+        "ratio": 0.708,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600987_mcp-tdx-connector-tdx_api_data-1796039510018-d2d3f9.txt",
+    "code": "600987",
+    "latest": "2026-11-05",
+    "float_shares": 1020818873,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一零零六组合",
+        "fund": "yanglao",
+        "shares": 10000000,
+        "ratio": 0.98,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_600993_mcp-tdx-connector-tdx_api_data-1796039513859-683910.txt",
+    "code": "600993",
+    "latest": "2026-09-30",
+    "float_shares": 430317966,
+    "float_date": "2026-07-22",
+    "hits": [
+      {
+        "holder": "全国社保基金六零四组合",
+        "fund": "shebao",
+        "shares": 3673823,
+        "ratio": 0.854,
+        "ratio_basis": "2026-07-22",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零七组合",
+        "fund": "yanglao",
+        "shares": 7914223,
+        "ratio": 1.839,
+        "ratio_basis": "2026-07-22",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601058_mcp-tdx-connector-tdx_api_data-1796039518220-fb95e2.txt",
+    "code": "601058",
+    "latest": "2026-09-30",
+    "float_shares": 3288100259,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一一组合",
+        "fund": "shebao",
+        "shares": 34575980,
+        "ratio": 1.052,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 93422400,
+        "ratio": 2.841,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 79263943,
+        "ratio": 2.411,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601088_chatcmpl-tool-8f1a0b1b4cb26641-e12e57b2.txt",
+    "code": "601088",
+    "latest": "2026-09-30",
+    "float_shares": 16491037955,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 436687905,
+        "ratio": 2.648,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601101_mcp-tdx-connector-tdx_api_data-1796039550928-db6778.txt",
+    "code": "601101",
+    "latest": "2026-09-30",
+    "float_shares": 1439997926,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零四组合",
+        "fund": "yanglao",
+        "shares": 13644920,
+        "ratio": 0.948,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "汇添富基金管理股份有限公司-社保基金四二三组合",
+        "fund": "shebao",
+        "shares": 10517120,
+        "ratio": 0.73,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601233_mcp-tdx-connector-tdx_api_data-1796039555143-fe6953.txt",
+    "code": "601233",
+    "latest": "2026-09-30",
+    "float_shares": 2374672220,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一五组合",
+        "fund": "shebao",
+        "shares": 14150558,
+        "ratio": 0.596,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四一八组合",
+        "fund": "shebao",
+        "shares": 21564084,
+        "ratio": 0.908,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零九组合",
+        "fund": "yanglao",
+        "shares": 20307500,
+        "ratio": 0.855,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601288_mcp-tdx-connector-tdx_api_data-1796038627226-59461b.txt",
+    "code": "601288",
+    "latest": "2026-09-30",
+    "float_shares": 319244210777,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 1842751177,
+        "ratio": 0.577,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金投资有限责任公司",
+        "fund": "huijin",
+        "shares": 140488809651,
+        "ratio": 44.007,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金资产管理有限责任公司",
+        "fund": "huijin",
+        "shares": 1255434700,
+        "ratio": 0.393,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "全国社会保障基金理事会",
+        "fund": "shebao",
+        "shares": 23520968297,
+        "ratio": 7.368,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601319_mcp-tdx-connector-tdx_api_data-1796039558560-271091.txt",
+    "code": "601319",
+    "latest": "2026-09-30",
+    "float_shares": 35497756583,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社会保障基金理事会",
+        "fund": "shebao",
+        "shares": 5605582779,
+        "ratio": 15.791,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一九零八组合",
+        "fund": "yanglao",
+        "shares": 53722400,
+        "ratio": 0.151,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601328_chatcmpl-tool-844f4896a8bf38c1-7e27f151.txt",
+    "code": "601328",
+    "latest": "2026-09-30",
+    "float_shares": 26072439569,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 1891651202,
+        "ratio": 7.255,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "全国社会保障基金理事会",
+        "fund": "shebao",
+        "shares": 11538488900,
+        "ratio": 44.256,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601328_mcp-tdx-connector-tdx_api_data-1796038566243-b30633.txt",
+    "code": "601328",
+    "latest": "2026-09-30",
+    "float_shares": 26072439569,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 1891651202,
+        "ratio": 7.255,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "全国社会保障基金理事会",
+        "fund": "shebao",
+        "shares": 11538488900,
+        "ratio": 44.256,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601398_mcp-tdx-connector-tdx_api_data-1796038630962-ed5ed5.txt",
+    "code": "601398",
+    "latest": "2026-09-30",
+    "float_shares": 269612212539,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 2416131540,
+        "ratio": 0.896,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金投资有限责任公司",
+        "fund": "huijin",
+        "shares": 124004660940,
+        "ratio": 45.994,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金资产管理有限责任公司",
+        "fund": "huijin",
+        "shares": 1013921700,
+        "ratio": 0.376,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "全国社会保障基金理事会",
+        "fund": "shebao",
+        "shares": 12331645186,
+        "ratio": 4.574,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601601_mcp-tdx-connector-tdx_api_data-1796038495546-4164c3.txt",
+    "code": "601601",
+    "latest": "2026-09-30",
+    "float_shares": 6845041455,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 141090934,
+        "ratio": 2.061,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601609_mcp-tdx-connector-tdx_api_data-1796039563291-f0db71.txt",
+    "code": "601609",
+    "latest": "2026-11-24",
+    "float_shares": 1787982221,
+    "float_date": "2026-10-23",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零四组合",
+        "fund": "yanglao",
+        "shares": 19221342,
+        "ratio": 1.075,
+        "ratio_basis": "2026-10-23",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601628_mcp-tdx-connector-tdx_api_data-1796038635839-5ddb4b.txt",
+    "code": "601628",
+    "latest": "2026-09-30",
+    "float_shares": 20823530000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 507082766,
+        "ratio": 2.435,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金资产管理有限责任公司",
+        "fund": "huijin",
+        "shares": 117165585,
+        "ratio": 0.563,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "全国社保基金四零一组合",
+        "fund": "shebao",
+        "shares": 11889326,
+        "ratio": 0.057,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601633_mcp-tdx-connector-tdx_api_data-1796038589903-7942f8.txt",
+    "code": "601633",
+    "latest": "2026-09-30",
+    "float_shares": 6213232899,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 72245721,
+        "ratio": 1.163,
+        "ratio_basis": "2026-09-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "全国社保基金一零三组合",
+        "fund": "shebao",
+        "shares": 57500000,
+        "ratio": 0.925,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601636_mcp-tdx-connector-tdx_api_data-1796039567253-334e00.txt",
+    "code": "601636",
+    "latest": "2026-09-30",
+    "float_shares": 2958653728,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一四组合",
+        "fund": "shebao",
+        "shares": 47517919,
+        "ratio": 1.606,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 39708455,
+        "ratio": 1.342,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 22509700,
+        "ratio": 0.761,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601702_mcp-tdx-connector-tdx_api_data-1796039570723-ce212b.txt",
+    "code": "601702",
+    "latest": "2026-09-30",
+    "float_shares": 998530600,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 5998361,
+        "ratio": 0.601,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四零一组合",
+        "fund": "shebao",
+        "shares": 6112786,
+        "ratio": 0.612,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "博时基金管理有限公司-社保基金16012组合",
+        "fund": "shebao",
+        "shares": 6503700,
+        "ratio": 0.651,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 6317000,
+        "ratio": 0.633,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601799_mcp-tdx-connector-tdx_api_data-1796039574577-970867.txt",
+    "code": "601799",
+    "latest": "2026-09-30",
+    "float_shares": 285679419,
+    "float_date": "2026-07-28",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一五零二二组合",
+        "fund": "yanglao",
+        "shares": 1716726,
+        "ratio": 0.601,
+        "ratio_basis": "2026-07-28",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601808_mcp-tdx-connector-tdx_api_data-1796038599327-bef139.txt",
+    "code": "601808",
+    "latest": "2026-09-30",
+    "float_shares": 2960468000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 13286376,
+        "ratio": 0.449,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601857_mcp-tdx-connector-tdx_api_data-1796038605764-cc7708.txt",
+    "code": "601857",
+    "latest": "2026-09-30",
+    "float_shares": 161922077818,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 242064861,
+        "ratio": 0.149,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601877_mcp-tdx-connector-tdx_api_data-1796039578315-0f7d39.txt",
+    "code": "601877",
+    "latest": "2026-09-30",
+    "float_shares": 2148968976,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 20454662,
+        "ratio": 0.952,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 20879777,
+        "ratio": 0.972,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601898_mcp-tdx-connector-tdx_api_data-1796038610595-b5dcac.txt",
+    "code": "601898",
+    "latest": "2026-09-30",
+    "float_shares": 9152000400,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 204293132,
+        "ratio": 2.232,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601900_mcp-tdx-connector-tdx_api_data-1796039582184-1ad3aa.txt",
+    "code": "601900",
+    "latest": "2026-09-30",
+    "float_shares": 881970094,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零四组合",
+        "fund": "yanglao",
+        "shares": 4691900,
+        "ratio": 0.532,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601928_mcp-tdx-connector-tdx_api_data-1796039585878-f9cf23.txt",
+    "code": "601928",
+    "latest": "2026-09-30",
+    "float_shares": 2544900000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一零零一组合",
+        "fund": "yanglao",
+        "shares": 10099844,
+        "ratio": 0.397,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601939_mcp-tdx-connector-tdx_api_data-1796038639859-933e53.txt",
+    "code": "601939",
+    "latest": "2026-09-30",
+    "float_shares": 9593657606,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 2189259672,
+        "ratio": 22.82,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金投资有限责任公司",
+        "fund": "huijin",
+        "shares": 142857887595,
+        "ratio": 1489.087,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金资产管理有限责任公司",
+        "fund": "huijin",
+        "shares": 496639800,
+        "ratio": 5.177,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601988_mcp-tdx-connector-tdx_api_data-1796038643878-11ae86.txt",
+    "code": "601988",
+    "latest": "2026-09-30",
+    "float_shares": 210765514846,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 7941164885,
+        "ratio": 3.768,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金投资有限责任公司",
+        "fund": "huijin",
+        "shares": 188791906533,
+        "ratio": 89.574,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金资产管理有限责任公司",
+        "fund": "huijin",
+        "shares": 1810024500,
+        "ratio": 0.859,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_601998_mcp-tdx-connector-tdx_api_data-1796038648091-a74d62.txt",
+    "code": "601998",
+    "latest": "2026-09-30",
+    "float_shares": 40762999287,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "中国证券金融股份有限公司",
+        "fund": "zhengjin",
+        "shares": 644599847,
+        "ratio": 1.581,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      },
+      {
+        "holder": "中央汇金资产管理有限责任公司",
+        "fund": "huijin",
+        "shares": 267137050,
+        "ratio": 0.655,
+        "ratio_basis": "2026-06-30",
+        "category": "特殊法人"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603040_mcp-tdx-connector-tdx_api_data-1796039590050-dc1524.txt",
+    "code": "603040",
+    "latest": "2026-09-30",
+    "float_shares": 197350222,
+    "float_date": "2026-08-19",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零三组合",
+        "fund": "yanglao",
+        "shares": 4126887,
+        "ratio": 2.091,
+        "ratio_basis": "2026-08-19",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603087_mcp-tdx-connector-tdx_api_data-1796039593712-0ea70c.txt",
+    "code": "603087",
+    "latest": "2026-09-30",
+    "float_shares": 561416587,
+    "float_date": "2026-08-24",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 18614962,
+        "ratio": 3.316,
+        "ratio_basis": "2026-08-24",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零二组合",
+        "fund": "yanglao",
+        "shares": 3792275,
+        "ratio": 0.675,
+        "ratio_basis": "2026-08-24",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零二组合",
+        "fund": "yanglao",
+        "shares": 19004220,
+        "ratio": 3.385,
+        "ratio_basis": "2026-08-24",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603128_mcp-tdx-connector-tdx_api_data-1796039597459-087519.txt",
+    "code": "603128",
+    "latest": "2026-09-30",
+    "float_shares": 1309046494,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一一零一组合",
+        "fund": "yanglao",
+        "shares": 2575900,
+        "ratio": 0.197,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603129_mcp-tdx-connector-tdx_api_data-1796039600417-f226dc.txt",
+    "code": "603129",
+    "latest": "2026-09-30",
+    "float_shares": 153482763,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一零一组合",
+        "fund": "shebao",
+        "shares": 1550632,
+        "ratio": 1.01,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四零六组合",
+        "fund": "shebao",
+        "shares": 2132918,
+        "ratio": 1.39,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一六零二二组合",
+        "fund": "yanglao",
+        "shares": 6037740,
+        "ratio": 3.934,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603181_mcp-tdx-connector-tdx_api_data-1796039604093-656627.txt",
+    "code": "603181",
+    "latest": "2026-09-30",
+    "float_shares": 588700000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一五零一一组合",
+        "fund": "yanglao",
+        "shares": 16840000,
+        "ratio": 2.861,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603190_mcp-tdx-connector-tdx_api_data-1796039607024-823e0b.txt",
+    "code": "603190",
+    "latest": "2026-09-30",
+    "float_shares": 168000000,
+    "float_date": "2026-08-17",
+    "hits": [
+      {
+        "holder": "基本养老保险基金九零三组合",
+        "fund": "yanglao",
+        "shares": 398700,
+        "ratio": 0.237,
+        "ratio_basis": "2026-08-17",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603308_mcp-tdx-connector-tdx_api_data-1796039611076-a1d1ea.txt",
+    "code": "603308",
+    "latest": "2026-09-30",
+    "float_shares": 728433921,
+    "float_date": "2026-08-27",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零七组合",
+        "fund": "yanglao",
+        "shares": 4668700,
+        "ratio": 0.641,
+        "ratio_basis": "2026-08-27",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603556_mcp-tdx-connector-tdx_api_data-1796039619762-1dd877.txt",
+    "code": "603556",
+    "latest": "2026-11-04",
+    "float_shares": 486264170,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零七组合",
+        "fund": "yanglao",
+        "shares": 4940670,
+        "ratio": 1.016,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603590_mcp-tdx-connector-tdx_api_data-1796039623348-98e732.txt",
+    "code": "603590",
+    "latest": "2026-09-30",
+    "float_shares": 158997077,
+    "float_date": "2026-09-22",
+    "hits": [
+      {
+        "holder": "中信证券股份有限公司-社保基金17052组合",
+        "fund": "shebao",
+        "shares": 2222200,
+        "ratio": 1.398,
+        "ratio_basis": "2026-09-22",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零八组合",
+        "fund": "yanglao",
+        "shares": 1152700,
+        "ratio": 0.725,
+        "ratio_basis": "2026-09-22",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零九组合",
+        "fund": "yanglao",
+        "shares": 2403244,
+        "ratio": 1.512,
+        "ratio_basis": "2026-09-22",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603605_mcp-tdx-connector-tdx_api_data-1796039627778-f211ca.txt",
+    "code": "603605",
+    "latest": "2026-09-30",
+    "float_shares": 395976172,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一六零三二组合",
+        "fund": "yanglao",
+        "shares": 3865741,
+        "ratio": 0.976,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603708_mcp-tdx-connector-tdx_api_data-1796039631236-fb77b1.txt",
+    "code": "603708",
+    "latest": "2026-09-30",
+    "float_shares": 638338675,
+    "float_date": "2026-08-19",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一零零三组合",
+        "fund": "yanglao",
+        "shares": 2806100,
+        "ratio": 0.44,
+        "ratio_basis": "2026-08-19",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603733_mcp-tdx-connector-tdx_api_data-1796039667498-2d3ccd.txt",
+    "code": "603733",
+    "latest": "2026-09-30",
+    "float_shares": 817253230,
+    "float_date": "2026-07-24",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 4961748,
+        "ratio": 0.607,
+        "ratio_basis": "2026-07-24",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603863_mcp-tdx-connector-tdx_api_data-1796039671980-a78aaa.txt",
+    "code": "603863",
+    "latest": "2026-09-30",
+    "float_shares": 204650000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 1244100,
+        "ratio": 0.608,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603979_mcp-tdx-connector-tdx_api_data-1796039677187-248123.txt",
+    "code": "603979",
+    "latest": "2026-10-26",
+    "float_shares": 623794527,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一一组合",
+        "fund": "shebao",
+        "shares": 5518025,
+        "ratio": 0.885,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一一零组合",
+        "fund": "shebao",
+        "shares": 6089333,
+        "ratio": 0.976,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一五零二二组合",
+        "fund": "yanglao",
+        "shares": 4649292,
+        "ratio": 0.745,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_603990_mcp-tdx-connector-tdx_api_data-1796039681138-896ef9.txt",
+    "code": "603990",
+    "latest": "2026-09-30",
+    "float_shares": 305245431,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零四组合",
+        "fund": "yanglao",
+        "shares": 3594700,
+        "ratio": 1.178,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_605305_mcp-tdx-connector-tdx_api_data-1796039685570-b31463.txt",
+    "code": "605305",
+    "latest": "2026-09-30",
+    "float_shares": 212520000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零一组合",
+        "fund": "yanglao",
+        "shares": 1452650,
+        "ratio": 0.684,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金八零八组合",
+        "fund": "yanglao",
+        "shares": 1457278,
+        "ratio": 0.686,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688029_mcp-tdx-connector-tdx_api_data-1796039689062-821d6f.txt",
+    "code": "688029",
+    "latest": "2026-11-16",
+    "float_shares": 187847422,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一三组合",
+        "fund": "shebao",
+        "shares": 4000095,
+        "ratio": 2.129,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一一四组合",
+        "fund": "shebao",
+        "shares": 2292251,
+        "ratio": 1.22,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 3675459,
+        "ratio": 1.957,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688051_mcp-tdx-connector-tdx_api_data-1796039693494-6521a7.txt",
+    "code": "688051",
+    "latest": "2026-09-30",
+    "float_shares": 77334000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金八零五组合",
+        "fund": "yanglao",
+        "shares": 405123,
+        "ratio": 0.524,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688052_mcp-tdx-connector-tdx_api_data-1796039697034-0ee7e0.txt",
+    "code": "688052",
+    "latest": "2026-09-30",
+    "float_shares": 143410247,
+    "float_date": "2026-08-05",
+    "hits": [
+      {
+        "holder": "全国社保基金四零六组合",
+        "fund": "shebao",
+        "shares": 2000560,
+        "ratio": 1.395,
+        "ratio_basis": "2026-08-05",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零五组合",
+        "fund": "yanglao",
+        "shares": 2310748,
+        "ratio": 1.611,
+        "ratio_basis": "2026-08-05",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688068_mcp-tdx-connector-tdx_api_data-1796039700117-1f03c6.txt",
+    "code": "688068",
+    "latest": "2026-09-30",
+    "float_shares": 92754116,
+    "float_date": "2026-08-07",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一六零二二组合",
+        "fund": "yanglao",
+        "shares": 3600061,
+        "ratio": 3.881,
+        "ratio_basis": "2026-08-07",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688083_mcp-tdx-connector-tdx_api_data-1796039703282-595ccd.txt",
+    "code": "688083",
+    "latest": "2026-09-30",
+    "float_shares": 169646246,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金一一四组合",
+        "fund": "shebao",
+        "shares": 1921366,
+        "ratio": 1.133,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "全国社保基金一一零组合",
+        "fund": "shebao",
+        "shares": 2049866,
+        "ratio": 1.208,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零四组合",
+        "fund": "yanglao",
+        "shares": 2865038,
+        "ratio": 1.689,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688208_mcp-tdx-connector-tdx_api_data-1796039706269-f236f0.txt",
+    "code": "688208",
+    "latest": "2026-09-30",
+    "float_shares": 670186411,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 8705833,
+        "ratio": 1.299,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      },
+      {
+        "holder": "易方达基金管理有限公司-社保基金17042组合",
+        "fund": "shebao",
+        "shares": 9947428,
+        "ratio": 1.484,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688236_mcp-tdx-connector-tdx_api_data-1796039709176-4220fa.txt",
+    "code": "688236",
+    "latest": "2026-09-30",
+    "float_shares": 288428000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金九零三组合",
+        "fund": "yanglao",
+        "shares": 970903,
+        "ratio": 0.337,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688372_mcp-tdx-connector-tdx_api_data-1796039712661-bad746.txt",
+    "code": "688372",
+    "latest": "2026-09-30",
+    "float_shares": 168996530,
+    "float_date": "2026-07-27",
+    "hits": [
+      {
+        "holder": "中信证券股份有限公司-社保基金17052组合",
+        "fund": "shebao",
+        "shares": 1438883,
+        "ratio": 0.851,
+        "ratio_basis": "2026-07-27",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 1016247,
+        "ratio": 0.601,
+        "ratio_basis": "2026-07-27",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688433_mcp-tdx-connector-tdx_api_data-1796039716143-d9a93a.txt",
+    "code": "688433",
+    "latest": "2026-11-11",
+    "float_shares": 416270341,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一二零五组合",
+        "fund": "yanglao",
+        "shares": 5960503,
+        "ratio": 1.432,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688502_mcp-tdx-connector-tdx_api_data-1796039720690-c58241.txt",
+    "code": "688502",
+    "latest": "2026-09-30",
+    "float_shares": 52801012,
+    "float_date": "2026-09-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金二零零四组合",
+        "fund": "yanglao",
+        "shares": 202442,
+        "ratio": 0.383,
+        "ratio_basis": "2026-09-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688522_mcp-tdx-connector-tdx_api_data-1796039726849-6b4c9d.txt",
+    "code": "688522",
+    "latest": "2026-09-30",
+    "float_shares": 172184486,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一八零一组合",
+        "fund": "yanglao",
+        "shares": 814356,
+        "ratio": 0.473,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688543_mcp-tdx-connector-tdx_api_data-1796039730789-b13570.txt",
+    "code": "688543",
+    "latest": "2026-09-30",
+    "float_shares": 250610433,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金四一三组合",
+        "fund": "shebao",
+        "shares": 2660316,
+        "ratio": 1.062,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二一零一组合",
+        "fund": "yanglao",
+        "shares": 1757016,
+        "ratio": 0.701,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688631_mcp-tdx-connector-tdx_api_data-1796039734284-046202.txt",
+    "code": "688631",
+    "latest": "2026-09-30",
+    "float_shares": 163470000,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金一六零五二组合",
+        "fund": "yanglao",
+        "shares": 1294834,
+        "ratio": 0.792,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688709_mcp-tdx-connector-tdx_api_data-1796039737796-f67bca.txt",
+    "code": "688709",
+    "latest": "2026-09-30",
+    "float_shares": 221746251,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "基本养老保险基金九零三组合",
+        "fund": "yanglao",
+        "shares": 2159700,
+        "ratio": 0.974,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  },
+  {
+    "file": "gdyj_688789_mcp-tdx-connector-tdx_api_data-1796039745260-ada8ea.txt",
+    "code": "688789",
+    "latest": "2026-09-30",
+    "float_shares": 180256107,
+    "float_date": "2026-06-30",
+    "hits": [
+      {
+        "holder": "全国社保基金六零四组合",
+        "fund": "shebao",
+        "shares": 6230225,
+        "ratio": 3.456,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      },
+      {
+        "holder": "基本养老保险基金二零零九组合",
+        "fund": "yanglao",
+        "shares": 4187101,
+        "ratio": 2.323,
+        "ratio_basis": "2026-06-30",
+        "category": "社保"
+      }
+    ]
+  }
+]
