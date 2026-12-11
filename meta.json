@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10 17:54:47",
+  "generated_at": "2026-12-11 19:03:24",
   "freq": "month",
-  "data_until": "2026-12-09",
+  "data_until": "2026-12-10",
   "n_etf": 1821,
   "n_cats": 8,
   "summary": [
@@ -9,17 +9,17 @@
       "name": "宽基",
       "n": 8,
       "leader": "大盘",
-      "leader_chg": 3391.3,
+      "leader_chg": 3404.1,
       "d5": "中小盘",
-      "d5_chg": 3.3
+      "d5_chg": 3.2
     },
     {
       "name": "金融地产",
       "n": 4,
       "leader": "券商",
-      "leader_chg": 700.5,
+      "leader_chg": 696.8,
       "d5": "地产基建",
-      "d5_chg": 1.5
+      "d5_chg": 3.7
     },
     {
       "name": "债券",
@@ -33,41 +33,41 @@
       "name": "科技",
       "n": 9,
       "leader": "半导体芯片",
-      "leader_chg": 2346.5,
-      "d5": "传媒游戏",
-      "d5_chg": -4.5
+      "leader_chg": 2446.6,
+      "d5": "半导体芯片",
+      "d5_chg": 6.7
     },
     {
       "name": "资源",
       "n": 8,
       "leader": "贵金属",
-      "leader_chg": 376.6,
+      "leader_chg": 376.7,
       "d5": "煤炭",
-      "d5_chg": -5.3
+      "d5_chg": -6.7
     },
     {
       "name": "新能源",
       "n": 7,
       "leader": "电池",
-      "leader_chg": 241.9,
+      "leader_chg": 242.0,
       "d5": "新能源综合",
-      "d5_chg": 2.6
+      "d5_chg": 4.4
     },
     {
       "name": "医药",
       "n": 3,
       "leader": "医药综合",
-      "leader_chg": 785.0,
+      "leader_chg": 780.2,
       "d5": "创新药",
-      "d5_chg": -2.4
+      "d5_chg": -2.5
     },
     {
       "name": "消费",
       "n": 4,
       "leader": "消费服务",
-      "leader_chg": 263.3,
-      "d5": "食品饮料",
-      "d5_chg": -2.6
+      "leader_chg": 269.1,
+      "d5": "消费服务",
+      "d5_chg": 3.1
     }
   ]
 }
