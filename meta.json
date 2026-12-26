@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-25 09:35:26",
+  "generated_at": "2026-12-26 09:29:44",
   "freq": "month",
-  "data_until": "2026-12-24",
-  "n_etf": 1837,
+  "data_until": "2026-12-25",
+  "n_etf": 1838,
   "n_cats": 8,
   "summary": [
     {
       "name": "宽基",
       "n": 8,
       "leader": "大盘",
-      "leader_chg": 3561.5,
+      "leader_chg": 3577.3,
       "d5": "中小盘",
-      "d5_chg": 4.0
+      "d5_chg": 6.2
     },
     {
       "name": "金融地产",
       "n": 4,
       "leader": "券商",
-      "leader_chg": 678.8,
+      "leader_chg": 670.6,
       "d5": "地产基建",
-      "d5_chg": -5.2
+      "d5_chg": -6.0
     },
     {
       "name": "债券",
       "n": 3,
       "leader": "长期利率债",
-      "leader_chg": 16.1,
+      "leader_chg": 16.3,
       "d5": "地方政府债",
-      "d5_chg": 11.0
+      "d5_chg": 16.7
     },
     {
       "name": "科技",
       "n": 9,
       "leader": "半导体芯片",
-      "leader_chg": 2643.9,
+      "leader_chg": 2621.2,
       "d5": "通信",
-      "d5_chg": -4.0
+      "d5_chg": -2.8
     },
     {
       "name": "资源",
       "n": 8,
       "leader": "贵金属",
-      "leader_chg": 376.5,
+      "leader_chg": 376.8,
       "d5": "煤炭",
       "d5_chg": -7.0
     },
@@ -49,25 +49,25 @@
       "name": "新能源",
       "n": 7,
       "leader": "电池",
-      "leader_chg": 236.2,
+      "leader_chg": 236.1,
       "d5": "电力",
-      "d5_chg": 3.0
+      "d5_chg": 1.9
     },
     {
       "name": "医药",
       "n": 3,
       "leader": "医药综合",
-      "leader_chg": 772.3,
-      "d5": "医药综合",
-      "d5_chg": -0.7
+      "leader_chg": 776.4,
+      "d5": "中药",
+      "d5_chg": -0.6
     },
     {
       "name": "消费",
       "n": 4,
       "leader": "消费服务",
-      "leader_chg": 277.5,
+      "leader_chg": 275.2,
       "d5": "消费服务",
-      "d5_chg": 1.8
+      "d5_chg": 1.0
     }
   ]
 }
