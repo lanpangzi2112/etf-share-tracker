@@ -59,6 +59,10 @@ section.cat{margin-bottom:26px;scroll-margin-top:74px}
 .cat-h{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid #e6e6e6;padding-bottom:7px;margin-bottom:12px;flex-wrap:wrap}
 .cat-h h2{font-size:17px;font-weight:600;margin:0}
 .cat-h .m{font-size:12px;color:#888}
+.grp-block{margin-bottom:14px}
+.grp-h{display:flex;align-items:baseline;gap:10px;background:#eef4fb;border:1px solid #dce8f6;border-radius:8px;
+  padding:7px 13px;margin:0 0 8px;font-size:14px;font-weight:600;color:#2e5b8f;flex-wrap:wrap}
+.grp-h .m{font-size:12px;font-weight:400;color:#6a8cb3}
 details.theme{background:#fff;border:1px solid #eaeaea;border-radius:10px;margin-bottom:8px;overflow:hidden}
 details.theme[open]{border-color:#d4e2f2}
 summary{padding:10px 14px;cursor:pointer;list-style:none;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
@@ -97,9 +101,7 @@ const allCats=[...document.querySelectorAll('section.cat')];
 const cntEl=document.getElementById('cnt');
 let themeSort={key:'',dir:1}, rowSort={};
 function sortThemes(){
-  allCats.forEach(sec=>{
-    const box=sec.querySelector('.theme-list');
-    if(!box)return;
+  document.querySelectorAll('.theme-list').forEach(box=>{
     const ds=[...box.querySelectorAll('details.theme')];
     if(themeSort.key){
       ds.sort((a,b)=>{
@@ -144,6 +146,9 @@ function apply(){
     const vis=[...d.querySelectorAll('tr.row')].some(tr=>tr.style.display!=='none');
     d.style.display=vis?'':'none';
     if(q&&vis)d.open=true;
+  });
+  document.querySelectorAll('.grp-block').forEach(b=>{
+    b.style.display=[...b.querySelectorAll('details.theme')].some(d=>d.style.display!=='none')?'':'none';
   });
   allCats.forEach(s=>{
     s.style.display=[...s.querySelectorAll('details.theme')].some(d=>d.style.display!=='none')?'':'none';
@@ -293,22 +298,47 @@ def build(out: Path):
          "".join(f"<a href='#cat{i}'>{esc(c)}</a>" for i, c in enumerate(cats)),
          f"<a href='#unmapped'>未分类 ({len(un)})</a></div>"]
 
+    def theme_details(c, t):
+        items = by.get((c, t), [])
+        v = tt.get((c, t), 0)
+        pct = v / ct[c] * 100 if ct[c] else 0
+        short = t.split("/", 1)[1] if "/" in t else t
+        return (f"<details class='theme' data-share='{v:.4f}' data-cnt='{len(items)}'>"
+                f"<summary><span class='th-name'>{esc(short)}</span>"
+                f"<span class='th-m'>{len(items)} 只 · {v:,.1f} 亿份 · 占板块 {pct:.1f}%</span>"
+                f"<span class='bar'><i style='width:{min(pct, 100):.1f}%'></i></span></summary>"
+                f"<div class='tbl'>{table_html(items, v)}</div></details>")
+
     for i, c in enumerate(cats):
         ths = tord[c]
         nc = sum(len(by.get((c, t), [])) for t in ths)
         nl = sum(1 for t in ths for r in by.get((c, t), []) if r["live"])
         P.append(f"<section class='cat' id='cat{i}'><div class='cat-h'><h2>{esc(c)}</h2>"
                  f"<span class='m'>{len(ths)} 个主题 · {nc} 只标的 · 在档 {nl} 只 · "
-                 f"合计 {ct[c]:,.1f} 亿份</span></div><div class='theme-list'>")
-        for t in ths:
-            items = by.get((c, t), [])
-            v = tt.get((c, t), 0)
-            pct = v / ct[c] * 100 if ct[c] else 0
-            P.append(f"<details class='theme' data-share='{v:.4f}' data-cnt='{len(items)}'>"
-                     f"<summary><span class='th-name'>{esc(t)}</span>"
-                     f"<span class='th-m'>{len(items)} 只 · {v:,.1f} 亿份 · 占板块 {pct:.1f}%</span>"
-                     f"<span class='bar'><i style='width:{min(pct, 100):.1f}%'></i></span></summary>"
-                     f"<div class='tbl'>{table_html(items, v)}</div></details>")
+                 f"合计 {ct[c]:,.1f} 亿份</span></div>")
+        groups = list(dict.fromkeys(t.split("/", 1)[0] for t in ths if "/" in t))
+        if groups:
+            for g in groups:
+                gths = [t for t in ths if "/" in t and t.split("/", 1)[0] == g]
+                gv = sum(tt.get((c, t), 0) for t in gths)
+                gn = sum(len(by.get((c, t), [])) for t in gths)
+                P.append(f"<div class='grp-block'><div class='grp-h'>{esc(g)}"
+                         f"<span class='m'>{len(gths)} 个子主题 · {gn} 只 · {gv:,.1f} 亿份</span></div>"
+                         f"<div class='theme-list'>")
+                for t in gths:
+                    P.append(theme_details(c, t))
+                P.append("</div></div>")
+            rest = [t for t in ths if "/" not in t]
+            if rest:
+                P.append("<div class='theme-list'>")
+                for t in rest:
+                    P.append(theme_details(c, t))
+                P.append("</div>")
+        else:
+            P.append("<div class='theme-list'>")
+            for t in ths:
+                P.append(theme_details(c, t))
+            P.append("</div>")
         P.append("</div></section>")
 
     ut = sum(r["share"] or 0 for r in un)

@@ -266,25 +266,49 @@ def main():
     df = adjust_splits(df, splits, set(emap["code"]), flows)
     all_codes = set(df["code"])
 
-    cats = []
-    for cat, g in emap.groupby("category", sort=False):
+    # 复合主题「父级/子主题」：主视图按父级聚合（保持上一级总览口径），
+    # 子视图按子主题展开（点父级按钮下钻）。
+    parent_codes = {}
+    for _, r in emap.iterrows():
+        if "/" in r["theme"]:
+            parent_codes.setdefault(r["theme"].split("/", 1)[0], []).append(r["code"])
+
+    def _build_cat(cat, theme_groups):
         themes, colors, order = [], {}, []
-        for theme, tg in g.groupby("theme", sort=False):
-            s, missing = theme_series(df, tg["code"].tolist(), all_codes)
+        for theme, codes in theme_groups:
+            s_t, missing = theme_series(df, codes, all_codes)
             if missing:
                 log("警告：%s-%s 以下代码在数据中不存在（请核对 etf_map.csv）: %s"
                     % (cat, theme, ",".join(missing)))
-            if s is None or len(s) < 2:
+            if s_t is None or len(s_t) < 2:
                 log("跳过 %s-%s：有效数据点不足 2 个" % (cat, theme))
                 continue
-            themes.append((theme, s))
+            themes.append((theme, s_t))
             colors[theme] = PALETTE[len(order) % len(PALETTE)]
             order.append(theme)
-        if not themes:
-            log("跳过类别 %s：无有效主题" % cat)
-            continue
-        cats.append({"name": cat, "themes": themes, "colors": colors, "order": order})
-        log("%s：%d 个主题（%s）" % (cat, len(themes), "/".join(order)))
+        return {"name": cat, "themes": themes, "colors": colors, "order": order}
+
+    cats, sub_cats = [], []
+    for cat, g in emap.groupby("category", sort=False):
+        main_groups, seen = [], set()
+        for theme, tg in g.groupby("theme", sort=False):
+            parent = theme.split("/", 1)[0] if "/" in theme else None
+            if parent:
+                if parent in seen:
+                    continue
+                seen.add(parent)
+                main_groups.append((parent, parent_codes[parent]))
+            else:
+                main_groups.append((theme, tg["code"].tolist()))
+        c = _build_cat(cat, main_groups)
+        if c["themes"]:
+            cats.append(c)
+            log("%s：%d 个主题（%s）" % (cat, len(c["order"]), "/".join(c["order"])))
+        if any("/" in t for t in g["theme"]):
+            sc = _build_cat(cat, [(t, tg["code"].tolist())
+                                  for t, tg in g.groupby("theme", sort=False)])
+            if sc["themes"]:
+                sub_cats.append(sc)
 
     if not cats:
         raise SystemExit("没有任何类别生成成功，请检查 etf_map.csv 与数据")
@@ -355,142 +379,148 @@ def main():
     # 图③的日频公共轴：所有主题都用同一串交易日定位窗口，保证同期可比。
     # 若各主题各用 s.tail(N)，缺日或晚上市会让窗口起止日错位，60/120 日尤其明显。
     DAILY_AXIS = pd.DatetimeIndex(sorted(df["trade_date"].unique()))
-    for c in cats:
-        # 图③：调仓动向。对每个窗口 N，取「当期 N 日」与「上期 N 日」的份额
-        # 变化率，构成四象限（X=上期，Y=当期），净增份额决定气泡大小。
-        flow, flow_lbl = {}, {}
-        for N in WINDOWS:
-            pts = {}
-            for theme, s in c["themes"]:
-                al = s.reindex(DAILY_AXIS)
-                cur_i, base_i, prev_i = len(DAILY_AXIS) - 1, len(DAILY_AXIS) - 1 - N, len(DAILY_AXIS) - 1 - 2 * N
-                if prev_i < 0:
-                    continue
-                cur, mid, prv = al.iloc[cur_i], al.iloc[base_i], al.iloc[prev_i]
-                if pd.isna(cur) or pd.isna(mid) or pd.isna(prv) or not cur or not mid or not prv:
-                    continue
-                pts[theme] = {
-                    "y": round((float(cur) / float(mid) - 1) * 100, 2),   # 当期变化率
-                    "x": round((float(mid) / float(prv) - 1) * 100, 2),   # 上期变化率
-                    "net": round(float(cur) - float(mid), 2),            # 当期净增（亿份）
-                    "now": round(float(cur), 1),
+    def calc_cat(c):
+            # 图③：调仓动向。对每个窗口 N，取「当期 N 日」与「上期 N 日」的份额
+            # 变化率，构成四象限（X=上期，Y=当期），净增份额决定气泡大小。
+            flow, flow_lbl = {}, {}
+            for N in WINDOWS:
+                pts = {}
+                for theme, s in c["themes"]:
+                    al = s.reindex(DAILY_AXIS)
+                    cur_i, base_i, prev_i = len(DAILY_AXIS) - 1, len(DAILY_AXIS) - 1 - N, len(DAILY_AXIS) - 1 - 2 * N
+                    if prev_i < 0:
+                        continue
+                    cur, mid, prv = al.iloc[cur_i], al.iloc[base_i], al.iloc[prev_i]
+                    if pd.isna(cur) or pd.isna(mid) or pd.isna(prv) or not cur or not mid or not prv:
+                        continue
+                    pts[theme] = {
+                        "y": round((float(cur) / float(mid) - 1) * 100, 2),   # 当期变化率
+                        "x": round((float(mid) / float(prv) - 1) * 100, 2),   # 上期变化率
+                        "net": round(float(cur) - float(mid), 2),            # 当期净增（亿份）
+                        "now": round(float(cur), 1),
+                    }
+                flow[N] = pts
+                flow_lbl[N] = {
+                    "prev": DAILY_AXIS[prev_i].strftime("%Y-%m-%d") if prev_i >= 0 else "-",
+                    "mid": DAILY_AXIS[len(DAILY_AXIS) - 1 - N].strftime("%Y-%m-%d"),
+                    "cur": DAILY_AXIS[-1].strftime("%Y-%m-%d"),
                 }
-            flow[N] = pts
-            flow_lbl[N] = {
-                "prev": DAILY_AXIS[prev_i].strftime("%Y-%m-%d") if prev_i >= 0 else "-",
-                "mid": DAILY_AXIS[len(DAILY_AXIS) - 1 - N].strftime("%Y-%m-%d"),
-                "cur": DAILY_AXIS[-1].strftime("%Y-%m-%d"),
-            }
-        c["flow"] = flow
-        c["flowLabel"] = flow_lbl
+            c["flow"] = flow
+            c["flowLabel"] = flow_lbl
 
-        xs, p1s, p2s = [], {}, {}
-        for theme, s in c["themes"]:
-            al = _align(s, GLOBAL_AXIS, args.freq)
-            xs = [d.strftime("%Y-%m") if args.freq == "month" else d.strftime("%Y-%m-%d")
-                  for d in GLOBAL_AXIS]
-            raw1 = [_num(v) for v in al.values]
-            # 峰值够大用绝对门槛；小规模主题（债/中药/主动管理等）用相对门槛，
-            # 否则整组被判死、图②全空。
-            peak_all = max((v for v in raw1 if v is not None), default=0)
-            thr = MIN_BASE if peak_all >= MIN_BASE else max(MIN_BASE_FLOOR, peak_all * MIN_BASE_RATIO)
-            p1_trim, b, cut = _trim_base(raw1, thr)
-            if cut:
-                log("  基准裁剪 %s-%s：起点 %.4g 亿份 < %.2f，图②基准自 %s 起"
-                    % (c["name"], theme, _first_valid(raw1), thr,
-                       GLOBAL_AXIS[cut].strftime("%Y-%m")))
-            # 图①保留全量序列；裁剪只作用于图②的基准与有效区间
-            p1s[theme] = raw1
-            p2s[theme] = [None if v is None else round(v / b * 100, 1)
-                          for v in p1_trim] if b else [None] * len(p1_trim)
-        c["months"] = xs
-        c["panel1"] = p1s
-        c["panel2"] = p2s
+            xs, p1s, p2s = [], {}, {}
+            for theme, s in c["themes"]:
+                al = _align(s, GLOBAL_AXIS, args.freq)
+                xs = [d.strftime("%Y-%m") if args.freq == "month" else d.strftime("%Y-%m-%d")
+                      for d in GLOBAL_AXIS]
+                raw1 = [_num(v) for v in al.values]
+                # 峰值够大用绝对门槛；小规模主题（债/中药/主动管理等）用相对门槛，
+                # 否则整组被判死、图②全空。
+                peak_all = max((v for v in raw1 if v is not None), default=0)
+                thr = MIN_BASE if peak_all >= MIN_BASE else max(MIN_BASE_FLOOR, peak_all * MIN_BASE_RATIO)
+                p1_trim, b, cut = _trim_base(raw1, thr)
+                if cut:
+                    log("  基准裁剪 %s-%s：起点 %.4g 亿份 < %.2f，图②基准自 %s 起"
+                        % (c["name"], theme, _first_valid(raw1), thr,
+                           GLOBAL_AXIS[cut].strftime("%Y-%m")))
+                # 图①保留全量序列；裁剪只作用于图②的基准与有效区间
+                p1s[theme] = raw1
+                p2s[theme] = [None if v is None else round(v / b * 100, 1)
+                              for v in p1_trim] if b else [None] * len(p1_trim)
+            c["months"] = xs
+            c["panel1"] = p1s
+            c["panel2"] = p2s
 
-        # 图③轴：四象限必须对称。长窗口会出现小基数主题的极端爆发
-        # （如 120 日窗口卫星互联网上期 +610%、电网设备 +935%），若按 max 定轴，
-        # 其余主题会全部挤在原点。这里按分位数定轴，超界点由前端「贴边 + 三角标记」
-        # 呈现，数值不变、tooltip 仍给真实值。
-        def _flow_axis(N):
-            vals = sorted(abs(p[k]) for p in flow[N].values() for k in ("x", "y"))
-            if not vals:
-                return [-1, 1], 1
-            mx = vals[-1]
-            second = vals[-2] if len(vals) > 1 else mx
-            # 只有「最大值远超次大值」才算极端离群；正常波动一律按 max 定轴，不贴边
-            ref = second * 1.6 if mx > second * 2.5 else mx
-            lim, step = nice_axis(max(ref, 0.5), 4, 1.15)
-            return [-max(lim, 1), max(lim, 1)], step
+            # 图③轴：四象限必须对称。长窗口会出现小基数主题的极端爆发
+            # （如 120 日窗口卫星互联网上期 +610%、电网设备 +935%），若按 max 定轴，
+            # 其余主题会全部挤在原点。这里按分位数定轴，超界点由前端「贴边 + 三角标记」
+            # 呈现，数值不变、tooltip 仍给真实值。
+            def _flow_axis(N):
+                vals = sorted(abs(p[k]) for p in flow[N].values() for k in ("x", "y"))
+                if not vals:
+                    return [-1, 1], 1
+                mx = vals[-1]
+                second = vals[-2] if len(vals) > 1 else mx
+                # 只有「最大值远超次大值」才算极端离群；正常波动一律按 max 定轴，不贴边
+                ref = second * 1.6 if mx > second * 2.5 else mx
+                lim, step = nice_axis(max(ref, 0.5), 4, 1.15)
+                return [-max(lim, 1), max(lim, 1)], step
 
-        c["flowAxis"] = {N: _flow_axis(N) for N in WINDOWS}
-        c["flowNetMax"] = {N: max([abs(p["net"]) for p in flow[N].values()] or [1]) for N in WINDOWS}
+            c["flowAxis"] = {N: _flow_axis(N) for N in WINDOWS}
+            c["flowNetMax"] = {N: max([abs(p["net"]) for p in flow[N].values()] or [1]) for N in WINDOWS}
 
-        # 轴范围（上限与刻度步长都取整：max = step × n，刻度全是整数）
-        peak1 = max(max(_valid(v)) for v in p1s.values())
-        valid2 = [_valid(v) for v in p2s.values()]
-        peak2 = max(max(v) for v in valid2 if v) if any(valid2) else 110
-        c["y1max"], c["y1int"] = nice_axis(peak1, 7, 1.12)
-        c["y2max"], c["y2int"] = nice_axis(peak2, 5, 1.06, floor_at=110)
+            # 轴范围（上限与刻度步长都取整：max = step × n，刻度全是整数）
+            peak1 = max(max(_valid(v)) for v in p1s.values())
+            valid2 = [_valid(v) for v in p2s.values()]
+            peak2 = max(max(v) for v in valid2 if v) if any(valid2) else 110
+            c["y1max"], c["y1int"] = nice_axis(peak1, 7, 1.12)
+            c["y2max"], c["y2int"] = nice_axis(peak2, 5, 1.06, floor_at=110)
 
-        # TOP3（按变化幅度绝对值排序，与原看板口径一致；取各序列最后有效值）
-        # 图②全空的主题（全程未达 MIN_BASE）不参与排名
-        c["top3_p2"] = fmt_top3(sorted(((n, _last_valid(v) - 100) for n, v in p2s.items()
-                                        if _last_valid(v) is not None),
-                                       key=lambda x: -abs(x[1])))
-        # 图③各窗口的 TOP3（按当期变化率绝对值）
-        c["top3_flow"] = {N: fmt_top3(sorted(((n, p["y"]) for n, p in flow[N].items()),
-                                            key=lambda x: -abs(x[1]))) for N in WINDOWS}
+            # TOP3（按变化幅度绝对值排序，与原看板口径一致；取各序列最后有效值）
+            # 图②全空的主题（全程未达 MIN_BASE）不参与排名
+            c["top3_p2"] = fmt_top3(sorted(((n, _last_valid(v) - 100) for n, v in p2s.items()
+                                            if _last_valid(v) is not None),
+                                           key=lambda x: -abs(x[1])))
+            # 图③各窗口的 TOP3（按当期变化率绝对值）
+            c["top3_flow"] = {N: fmt_top3(sorted(((n, p["y"]) for n, p in flow[N].items()),
+                                                key=lambda x: -abs(x[1]))) for N in WINDOWS}
 
-        # 分析要素
-        # 长期冠军/失血王按「绝对增量」排序（亿份）——5 年窗口下百分比会被
-        # 小基数主题绑架（0.02→7.97 亿份 = +79600%），绝对增量才反映真实吸金
-        def _delta(n):
-            p = p1s[n]
-            a, b = _first_valid(p), _last_valid(p)
-            return (b - a) if (a is not None and b is not None) else 0.0
+            # 分析要素
+            # 长期冠军/失血王按「绝对增量」排序（亿份）——5 年窗口下百分比会被
+            # 小基数主题绑架（0.02→7.97 亿份 = +79600%），绝对增量才反映真实吸金
+            def _delta(n):
+                p = p1s[n]
+                a, b = _first_valid(p), _last_valid(p)
+                return (b - a) if (a is not None and b is not None) else 0.0
 
-        def _delta_pct(n):
-            p = p1s[n]
-            a, b = _first_valid(p), _last_valid(p)
-            return (b / a * 100 - 100) if (a and b is not None) else 0.0
+            def _delta_pct(n):
+                p = p1s[n]
+                a, b = _first_valid(p), _last_valid(p)
+                return (b / a * 100 - 100) if (a and b is not None) else 0.0
 
-        chg2 = sorted(((n, _delta(n)) for n in p1s), key=lambda x: -x[1])
-        chg5 = sorted(((n, p["y"]) for n, p in flow[5].items()), key=lambda x: -abs(x[1]))
-        c["leader"], c["leader_chg"] = chg2[0]
-        c["leader_pct"] = _delta_pct(c["leader"])
-        c["laggard"], c["laggard_chg"] = chg2[-1]
-        c["laggard_pct"] = _delta_pct(c["laggard"])
-        c["d5_leader"], c["d5_chg"] = chg5[0] if chg5 else ("-", 0.0)
-        c["d5_laggard"], c["d5_lchg"] = chg5[-1] if chg5 else ("-", 0.0)
-        lead_p1 = p1s[c["leader"]]
-        peak_i = max((i for i, v in enumerate(lead_p1) if v is not None),
-                     key=lambda i: lead_p1[i], default=0)
-        c["leader_peak"] = xs[peak_i] if xs else "-"
-        c["leader_end"] = _last_valid(lead_p1)
-        c["n_series"] = len(c["themes"])
-        peak_v = lead_p1[peak_i] if peak_i < len(lead_p1) else None
-        c["drawdown"] = (c["leader_end"] - peak_v) / peak_v * 100 if peak_v else 0.0
+            chg2 = sorted(((n, _delta(n)) for n in p1s), key=lambda x: -x[1])
+            chg5 = sorted(((n, p["y"]) for n, p in flow[5].items()), key=lambda x: -abs(x[1]))
+            c["leader"], c["leader_chg"] = chg2[0]
+            c["leader_pct"] = _delta_pct(c["leader"])
+            c["laggard"], c["laggard_chg"] = chg2[-1]
+            c["laggard_pct"] = _delta_pct(c["laggard"])
+            c["d5_leader"], c["d5_chg"] = chg5[0] if chg5 else ("-", 0.0)
+            c["d5_laggard"], c["d5_lchg"] = chg5[-1] if chg5 else ("-", 0.0)
+            lead_p1 = p1s[c["leader"]]
+            peak_i = max((i for i, v in enumerate(lead_p1) if v is not None),
+                         key=lambda i: lead_p1[i], default=0)
+            c["leader_peak"] = xs[peak_i] if xs else "-"
+            c["leader_end"] = _last_valid(lead_p1)
+            c["n_series"] = len(c["themes"])
+            peak_v = lead_p1[peak_i] if peak_i < len(lead_p1) else None
+            c["drawdown"] = (c["leader_end"] - peak_v) / peak_v * 100 if peak_v else 0.0
 
-        start_lbl = xs[0] if xs else "-"
-        d5_dir = "流入" if c["d5_chg"] >= 0 else "流出"
-        shape = ""
-        if c["drawdown"] <= -30:
-            shape = "，较峰值 %s 回撤 %.0f%%" % (c["leader_peak"], -c["drawdown"])
-        c["analysis"] = (
-            "<b>结构：</b>共 %d 个板块。<b>%s</b>是长期吸金主线，自 %s 以来累计份额净增 "
-            "<span class='%s'>%+.1f 亿份</span>（%+.1f%%）%s，当前合计 %s 亿份；"
-            "失血最多的是 <b>%s</b>（<span class='%s'>%+.1f 亿份</span>，%+.1f%%）。<br>"
-            "<b>近5个交易日：</b><b>%s</b>资金%s最明显（<span class='%s'>%+.1f%%</span>），"
-            "<b>%s</b>相对走弱（<span class='%s'>%+.1f%%</span>）。<br>"
-            "<b>读法：</b>图①看累计规模（亿份），图②看相对成立起点的长期成长，图③看调仓动向"
-            "（X=上期、Y=当期份额变化率；右上持续吸金，左上转为流入，右下转为流出，左下持续失血），"
-            "窗口可切 5/20/60/120 日。长期排名按净增份额（亿份）计，避免小基数主题百分比失真。"
-        ) % (c["n_series"], c["leader"], start_lbl,
-             "up" if c["leader_chg"] >= 0 else "down", c["leader_chg"], c["leader_pct"], shape,
-             "{:,.1f}".format(c["leader_end"] if c["leader_end"] else 0),
-             c["laggard"], "up" if c["laggard_chg"] >= 0 else "down", c["laggard_chg"], c["laggard_pct"],
-             c["d5_leader"], d5_dir, "up" if c["d5_chg"] >= 0 else "down", c["d5_chg"],
-             c["d5_laggard"], "up" if c["d5_lchg"] >= 0 else "down", c["d5_lchg"])
+            start_lbl = xs[0] if xs else "-"
+            d5_dir = "流入" if c["d5_chg"] >= 0 else "流出"
+            shape = ""
+            if c["drawdown"] <= -30:
+                shape = "，较峰值 %s 回撤 %.0f%%" % (c["leader_peak"], -c["drawdown"])
+            c["analysis"] = (
+                "<b>结构：</b>共 %d 个板块。<b>%s</b>是长期吸金主线，自 %s 以来累计份额净增 "
+                "<span class='%s'>%+.1f 亿份</span>（%+.1f%%）%s，当前合计 %s 亿份；"
+                "失血最多的是 <b>%s</b>（<span class='%s'>%+.1f 亿份</span>，%+.1f%%）。<br>"
+                "<b>近5个交易日：</b><b>%s</b>资金%s最明显（<span class='%s'>%+.1f%%</span>），"
+                "<b>%s</b>相对走弱（<span class='%s'>%+.1f%%</span>）。<br>"
+                "<b>读法：</b>图①看累计规模（亿份），图②看相对成立起点的长期成长，图③看调仓动向"
+                "（X=上期、Y=当期份额变化率；右上持续吸金，左上转为流入，右下转为流出，左下持续失血），"
+                "窗口可切 5/20/60/120 日。长期排名按净增份额（亿份）计，避免小基数主题百分比失真。"
+            ) % (c["n_series"], c["leader"], start_lbl,
+                 "up" if c["leader_chg"] >= 0 else "down", c["leader_chg"], c["leader_pct"], shape,
+                 "{:,.1f}".format(c["leader_end"] if c["leader_end"] else 0),
+                 c["laggard"], "up" if c["laggard_chg"] >= 0 else "down", c["laggard_chg"], c["laggard_pct"],
+                 c["d5_leader"], d5_dir, "up" if c["d5_chg"] >= 0 else "down", c["d5_chg"],
+                 c["d5_laggard"], "up" if c["d5_lchg"] >= 0 else "down", c["d5_lchg"])
+
+
+    for c in cats:
+        calc_cat(c)
+    for c in sub_cats:
+        calc_cat(c)
 
     # ---------- 汇总 ----------
     summary = [{"name": c["name"], "n": c["n_series"], "leader": c["leader"],
@@ -516,18 +546,81 @@ def main():
                         c["laggard"], c["laggard_chg"], c["d5_leader"], c["d5_chg"]))
     sumAna = "<br>".join(lines)
 
+    # ---------- 父级/子主题两级视图 ----------
+    # 主视图已是上一级总览（大盘 / 中小盘 各一条线）；groups 提供下钻的子主题视图。
+    def _short(t):
+        return t.split("/", 1)[1] if "/" in t else t
+
+    def _flow_axis_for(flow_map, N):
+        vals = sorted(abs(p[k]) for p in flow_map[N].values() for k in ("x", "y"))
+        if not vals:
+            return [-1, 1], 1
+        mx, second = vals[-1], (vals[-2] if len(vals) > 1 else vals[-1])
+        ref = second * 1.6 if mx > second * 2.5 else mx
+        lim, step = nice_axis(max(ref, 0.5), 4, 1.15)
+        return [-max(lim, 1), max(lim, 1)], step
+
+    def _analysis_for(v, group):
+        chg2 = sorted(((n, (_last_valid(v["panel1"][n]) or 0) - (_first_valid(v["panel1"][n]) or 0))
+                       for n in v["order"]), key=lambda x: -x[1])
+        chg5 = sorted(((n, p["y"]) for n, p in v["flow"][5].items()), key=lambda x: -abs(x[1]))
+        return ("<b>结构：</b>「%s」共 %d 个子主题。<b>%s</b>是长期吸金主线（净增 %+.1f 亿份），"
+                "失血最多 <b>%s</b>（%+.1f 亿份）。<br>"
+                "<b>近5个交易日：</b><b>%s</b>资金%s最明显（%+.1f%%），<b>%s</b>相对走弱（%+.1f%%）。"
+                "<br><b>读法：</b>点上方父级按钮可在「全部 / 大盘 / 中小盘」间切换；其余读法与各板块一致。"
+                % (group, len(v["order"]), chg2[0][0], chg2[0][1], chg2[-1][0], chg2[-1][1],
+                   chg5[0][0], "流入" if chg5[0][1] >= 0 else "流出", chg5[0][1],
+                   chg5[-1][0], chg5[-1][1]))
+
+    for sc in sub_cats:
+        target = next((c for c in cats if c["name"] == sc["name"]), None)
+        if target is None:
+            continue
+        parents = list(dict.fromkeys(t.split("/", 1)[0] for t in sc["order"] if "/" in t))
+        for g in parents:
+            keys = [t for t in sc["order"] if "/" in t and t.split("/", 1)[0] == g]
+            v = dict(sc)
+            v["name"] = g
+            v["order"] = [_short(t) for t in keys]
+            v["colors"] = {_short(t): sc["colors"][t] for t in keys}
+            v["panel1"] = {_short(t): sc["panel1"][t] for t in keys}
+            v["panel2"] = {_short(t): sc["panel2"][t] for t in keys}
+            v["flow"] = {N: {_short(t): p for t, p in sc["flow"][N].items() if t in keys}
+                         for N in WINDOWS}
+            v["flowAxis"] = {N: _flow_axis_for(v["flow"], N) for N in WINDOWS}
+            v["flowNetMax"] = {N: max([abs(p["net"]) for p in v["flow"][N].values()] or [1])
+                               for N in WINDOWS}
+            p1 = max(max(_valid(x)) for x in v["panel1"].values())
+            v2 = [_valid(x) for x in v["panel2"].values()]
+            p2 = max(max(x) for x in v2 if x) if any(v2) else 110
+            v["y1max"], v["y1int"] = nice_axis(p1, 7, 1.12)
+            v["y2max"], v["y2int"] = nice_axis(p2, 5, 1.06, floor_at=110)
+            v["top3_p2"] = fmt_top3(sorted(((_short(n), _last_valid(val) - 100)
+                                            for n, val in sc["panel2"].items()
+                                            if n in keys and _last_valid(val) is not None),
+                                           key=lambda x: -abs(x[1])))
+            v["top3_flow"] = {N: fmt_top3(sorted(((_short(n), p["y"])
+                                                  for n, p in sc["flow"][N].items() if n in keys),
+                                                 key=lambda x: -abs(x[1]))) for N in WINDOWS}
+            v["analysis"] = _analysis_for(v, g)
+            target.setdefault("groups", {})[g] = v
+
+    def _cat_data(c):
+        return {"key": c["name"], "name": c["name"], "y1max": c["y1max"],
+                "y1int": c["y1int"], "y2max": c["y2max"], "y2int": c["y2int"],
+                "top3_p2": c["top3_p2"], "top3_flow": c["top3_flow"],
+                "panel1": c["panel1"], "panel2": c["panel2"],
+                "flow": c["flow"], "flowAxis": c["flowAxis"],
+                "flowNetMax": c["flowNetMax"], "flowLabel": c["flowLabel"],
+                "colors": c["colors"], "order": c["order"],
+                "analysis": c["analysis"],
+                "groups": {g: _cat_data(v) for g, v in c.get("groups", {}).items()}}
+
     # ---------- 组装 DATA（与页面 JS 约定一致） ----------
     DATA = {
         "months": cats[0]["months"],
         "windows": list(WINDOWS), "defaultWin": DEFAULT_WIN,
-        "cats": [{"key": c["name"], "name": c["name"], "y1max": c["y1max"],
-                  "y1int": c["y1int"], "y2max": c["y2max"], "y2int": c["y2int"],
-                  "top3_p2": c["top3_p2"], "top3_flow": c["top3_flow"],
-                  "panel1": c["panel1"], "panel2": c["panel2"],
-                  "flow": c["flow"], "flowAxis": c["flowAxis"],
-                  "flowNetMax": c["flowNetMax"], "flowLabel": c["flowLabel"],
-                  "colors": c["colors"], "order": c["order"],
-                  "analysis": c["analysis"]} for c in cats],
+        "cats": [_cat_data(c) for c in cats],
         "summary": summary, "sumAna": sumAna,
     }
 
@@ -585,6 +678,12 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                     padding: 3px 11px; border-radius: 12px; cursor: pointer; }
   .win-bar button.active { background: #5b9bd5; border-color: #5b9bd5; color: #fff; font-weight: 600; }
   .win-bar .win-hint { font-size: 12px; color: #aaa; margin-left: 6px; }
+  .grp-bar { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 2px; align-items: center;
+             padding: 8px 10px; background: #f7f9fc; border: 1px solid #e9eef5; border-radius: 8px; }
+  .grp-bar .win-label { font-size: 12px; color: #888; margin-right: 2px; }
+  .grp-bar button { border: 1px solid #d8e2ee; background: #fff; color: #456; font-size: 13px;
+                    padding: 5px 14px; border-radius: 14px; cursor: pointer; }
+  .grp-bar button.active { background: #5b9bd5; border-color: #5b9bd5; color: #fff; font-weight: 600; }
   .tab-page { display: none; }
   .tab-page.active { display: block; }
   .panel-title { font-size: 15px; font-weight: 600; margin: 20px 0 4px; }
@@ -634,6 +733,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 const DATA = __DATA__;
 const MONTHS = DATA.months;
 const chartsByTab = {};
+const groupSel = {};
 let curTab = 0;
 
 // ---------- 构建 Tab 与页面 ----------
@@ -646,6 +746,7 @@ DATA.cats.forEach((c, i) => {
   const p = document.createElement('div');
   p.className = 'tab-page'; p.id = 'page-' + i;
   p.innerHTML =
+    (c.groups && Object.keys(c.groups).length ? '<div class="grp-bar" id="t' + i + 'grp"></div>' : '') +
     '<div class="panel-title">① 份额变化（亿份，累计）</div>' +
     '<div class="band-legend"><span>右侧滑条拖动手柄＝只缩放纵轴（横轴不变） · 双击图表复位</span></div>' +
     '<div id="t' + i + 'c1" class="chart h400"></div>' +
@@ -869,7 +970,9 @@ function bindYZoom(chart, store, n, pad, floorAt) {
 }
 
 function initTab(i) {
-  const c = DATA.cats[i], list = [];
+  const base = DATA.cats[i];
+  const c = (base.groups && groupSel[i]) ? base.groups[groupSel[i]] : base;
+  const list = [];
   const colors = c.order.map(n => [n, c.colors[n]]);
   const el1 = document.getElementById('t' + i + 'c1');
   const ch1 = echarts.init(el1);
@@ -1003,6 +1106,33 @@ function initTab(i) {
   document.getElementById('t' + i + 'ana').innerHTML = c.analysis;
   chartsByTab[i] = list;
   list.forEach(bindTipHighlight);
+
+  // 父级 / 子主题两级切换（宽基：全部 / 大盘 / 中小盘）
+  const gbar = document.getElementById('t' + i + 'grp');
+  if (base.groups && gbar) {
+    gbar.innerHTML = '';
+    const lbl = document.createElement('span');
+    lbl.className = 'win-label'; lbl.textContent = '父级：';
+    gbar.appendChild(lbl);
+    ['全部'].concat(Object.keys(base.groups)).forEach(g => {
+      const b = document.createElement('button');
+      b.textContent = g;
+      const sel = (g === '全部' && !groupSel[i]) || groupSel[i] === g;
+      if (sel) b.className = 'active';
+      b.onclick = () => {
+        if (sel) return;
+        groupSel[i] = (g === '全部') ? null : g;
+        (chartsByTab[i] || []).forEach(ch => { try { ch.dispose(); } catch (e) {} });
+        chartsByTab[i] = null;
+        ['c1', 'c2', 'c3'].forEach(k => {
+          const el = document.getElementById('t' + i + k);
+          if (el) el.replaceWith(el.cloneNode(false));  // 清掉旧容器上的事件监听
+        });
+        initTab(i);
+      };
+      gbar.appendChild(b);
+    });
+  }
 }
 
 function initSum() {
