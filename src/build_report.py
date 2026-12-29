@@ -33,6 +33,11 @@ PALETTE = ["#5b9bd5", "#e8963c", "#4caf50", "#e6c33c", "#9b59b6", "#26a69a",
 # （历史案例：短中期利率债起点 0.0168 亿份 → +76653%），故把起点推到首次达到该规模处
 # 注意：裁剪只作用于图②基准与有效区间，图①始终展示全量原始份额序列
 MIN_BASE = 100.0
+# 峰值不足 MIN_BASE 的主题（债券/中药/主动管理等整体小规模类别）若沿用绝对门槛，
+# 会整组判为"图②不展示"（债表二全空即此因）。改用相对门槛：峰值 2% 与 0.5 亿取大，
+# 既跳过极小基数起点，又让小规模主题有可比的归一化序列。
+MIN_BASE_RATIO = 0.02
+MIN_BASE_FLOOR = 0.5
 
 # 图①（累计份额）/ 图②（长期变化率）的横轴起点。2023-01-01 起算：
 # 裁全局轴即可让两图起点前移，图②的 100% 基准也随之改为各主题 2023 年
@@ -313,22 +318,23 @@ def main():
         vv = _valid(v)
         return vv[-1] if vv else None
 
-    def _trim_base(p1):
+    def _trim_base(p1, min_base):
         """图②归一化基准的小基数起点裁剪（只用于图②，不动图①全量序列）。
 
-        序列首日若不足 MIN_BASE 亿份（如短中期利率债起点只有 0.0168 亿份——
+        序列首日若不足 min_base 亿份（如短中期利率债起点只有 0.0168 亿份——
         511360 当时是 168 万份的迷你基金），归一化百分比会被基数拉爆
-        （+76653%），毫无解读价值。此处把图②起点推到「首次达到 MIN_BASE」的
+        （+76653%），毫无解读价值。此处把图②起点推到「首次达到 min_base」的
         位置，之前留断点；全程未达标的主题不在图②展示（基准返回 None）。
+        min_base 由调用方按主题峰值选定（大主题 100 亿绝对门槛，小规模主题相对门槛）。
         返回 (裁剪后的序列, 归一化基准, 裁剪掉的月数)。
         """
         b0 = _first_valid(p1)
         if b0 is None:
             return p1, None, 0
-        if b0 >= MIN_BASE:
+        if b0 >= min_base:
             return p1, b0, 0
         i = next((i for i, v in enumerate(p1)
-                  if v is not None and v >= MIN_BASE), None)
+                  if v is not None and v >= min_base), None)
         if i is None:
             return p1, None, 0   # 全程未达标 → 图②不展示该主题
         return [None] * i + p1[i:], p1[i], i
@@ -384,10 +390,14 @@ def main():
             xs = [d.strftime("%Y-%m") if args.freq == "month" else d.strftime("%Y-%m-%d")
                   for d in GLOBAL_AXIS]
             raw1 = [_num(v) for v in al.values]
-            p1_trim, b, cut = _trim_base(raw1)
+            # 峰值够大用绝对门槛；小规模主题（债/中药/主动管理等）用相对门槛，
+            # 否则整组被判死、图②全空。
+            peak_all = max((v for v in raw1 if v is not None), default=0)
+            thr = MIN_BASE if peak_all >= MIN_BASE else max(MIN_BASE_FLOOR, peak_all * MIN_BASE_RATIO)
+            p1_trim, b, cut = _trim_base(raw1, thr)
             if cut:
-                log("  基准裁剪 %s-%s：起点 %.4g 亿份 < %.0f，图②基准自 %s 起"
-                    % (c["name"], theme, _first_valid(raw1), MIN_BASE,
+                log("  基准裁剪 %s-%s：起点 %.4g 亿份 < %.2f，图②基准自 %s 起"
+                    % (c["name"], theme, _first_valid(raw1), thr,
                        GLOBAL_AXIS[cut].strftime("%Y-%m")))
             # 图①保留全量序列；裁剪只作用于图②的基准与有效区间
             p1s[theme] = raw1

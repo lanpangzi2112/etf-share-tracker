@@ -47,7 +47,10 @@ input[type=text]{flex:1;min-width:220px;padding:8px 12px;border:1px solid #d8d8d
 input[type=text]:focus{border-color:#5b9bd5}
 button{padding:7px 12px;border:1px solid #d8d8d8;background:#fff;border-radius:8px;cursor:pointer;font-size:13px;color:#444}
 button:hover{border-color:#5b9bd5;color:#185FA5}
+button.on{border-color:#5b9bd5;color:#185FA5;background:#eef4fb}
 label.chk{font-size:13px;color:#555;display:flex;gap:5px;align-items:center;cursor:pointer;white-space:nowrap}
+.sortgrp{display:flex;align-items:center;gap:4px;font-size:12px;color:#888;white-space:nowrap}
+.sortbtn{padding:5px 9px;font-size:12px}
 #cnt{font-size:12px;color:#888;white-space:nowrap}
 .nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
 .nav a{font-size:13px;padding:5px 11px;border:1px solid #e2e2e2;border-radius:16px;background:#fff;color:#555;text-decoration:none}
@@ -68,6 +71,11 @@ details[open]>summary:before{content:"▾"}
 .bar i{display:block;height:100%;background:#85B7EB}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th{text-align:left;color:#888;font-weight:400;font-size:12px;padding:7px 10px;background:#fbfbfb;border-top:1px solid #efefef;border-bottom:1px solid #efefef;white-space:nowrap}
+th.sortable{cursor:pointer;user-select:none}
+th.sortable:hover{color:#185FA5;background:#f0f6fc}
+th.sorted{color:#185FA5;font-weight:600}
+th .arw{color:#bbb;margin-left:3px;font-size:10px}
+th.sorted .arw{color:#185FA5}
 td{padding:6px 10px;border-bottom:1px solid #f4f4f4}
 tr.row:hover td{background:#f7fbff}
 td.code{font-family:ui-monospace,Consolas,monospace;color:#185FA5;white-space:nowrap}
@@ -87,6 +95,44 @@ const allRows=[...document.querySelectorAll('tr.row')];
 const allThemes=[...document.querySelectorAll('details.theme')];
 const allCats=[...document.querySelectorAll('section.cat')];
 const cntEl=document.getElementById('cnt');
+let themeSort={key:'',dir:1}, rowSort={};
+function sortThemes(){
+  allCats.forEach(sec=>{
+    const box=sec.querySelector('.theme-list');
+    if(!box)return;
+    const ds=[...box.querySelectorAll('details.theme')];
+    if(themeSort.key){
+      ds.sort((a,b)=>{
+        const av=parseFloat(a.dataset[themeSort.key]||0), bv=parseFloat(b.dataset[themeSort.key]||0);
+        return (av-bv)*themeSort.dir || a.dataset.ord-b.dataset.ord;
+      });
+    }else{
+      ds.sort((a,b)=>a.dataset.ord-b.dataset.ord);
+    }
+    ds.forEach(d=>box.appendChild(d));
+  });
+  document.querySelectorAll('.sortgrp[data-scope=theme] button').forEach(b=>{
+    b.classList.toggle('on', b.dataset.key===themeSort.key && (b.dataset.dir|0)===themeSort.dir);
+  });
+}
+function sortRows(table){
+  const key=rowSort.key, dir=rowSort.dir;
+  if(!key)return;
+  const tb=table.querySelector('tbody');
+  const rs=[...tb.querySelectorAll('tr.row')];
+  rs.sort((a,b)=>{
+    const av=a.dataset[key]||'', bv=b.dataset[key]||'';
+    let c;
+    if(key==='share'||key==='pct') c=(parseFloat(av)||0)-(parseFloat(bv)||0);
+    else c=av.localeCompare(bv,'zh-CN',{numeric:true});
+    return c*dir;
+  });
+  rs.forEach(r=>tb.appendChild(r));
+  table.querySelectorAll('th.sortable').forEach(th=>{
+    th.classList.toggle('sorted',th.dataset.key===key);
+    th.querySelector('.arw').textContent=th.dataset.key===key?(dir>0?'▲':'▼'):'↕';
+  });
+}
 function apply(){
   const q=qEl.value.trim().toLowerCase(), live=liveEl.checked;
   let n=0;
@@ -108,15 +154,36 @@ qEl.addEventListener('input',()=>{if(!qEl.value.trim())allThemes.forEach(d=>d.op
 liveEl.addEventListener('change',apply);
 document.getElementById('expand').onclick=()=>allThemes.forEach(d=>{if(d.style.display!=='none')d.open=true});
 document.getElementById('collapse').onclick=()=>allThemes.forEach(d=>d.open=false);
-document.getElementById('clear').onclick=()=>{qEl.value='';liveEl.checked=false;allThemes.forEach(d=>d.open=false);apply()};
-apply();"""
+document.getElementById('clear').onclick=()=>{qEl.value='';liveEl.checked=false;allThemes.forEach(d=>d.open=false);
+  themeSort={key:'',dir:1}; rowSort={}; sortThemes();
+  document.querySelectorAll('table').forEach(t=>{t.querySelectorAll('th.sortable').forEach(th=>{
+    th.classList.remove('sorted');th.querySelector('.arw').textContent='↕';});sortRows(t);});
+  apply()};
+document.querySelectorAll('.sortgrp[data-scope=theme] button').forEach(b=>{
+  b.onclick=()=>{
+    const k=b.dataset.key, d=b.dataset.dir|0;
+    if(themeSort.key===k && themeSort.dir===d){themeSort={key:'',dir:1}}
+    else{themeSort={key:k,dir:d}}
+    sortThemes();
+  };
+});
+document.querySelectorAll('th.sortable').forEach(th=>{
+  th.onclick=()=>{
+    const k=th.dataset.key, tbl=th.closest('table');
+    if(rowSort.key===k){rowSort.dir=-rowSort.dir}
+    else{rowSort={key:k,dir:1}}
+    sortRows(tbl);
+  };
+});
+allThemes.forEach((d,i)=>d.dataset.ord=i);
+sortThemes(); apply();"""
 
 esc = lambda s: html.escape(str(s), quote=True)
 fnum = lambda v: "—" if v is None else f"{v:,.2f}"
 
 
 def load():
-    m = pd.read_csv(MAP, dtype=str)
+    m = pd.read_csv(MAP, dtype=str, keep_default_na=False)
     m["code"] = m["code"].str.zfill(6)
     fs = sorted(DAILY.glob("share_*.parquet"))
     if not fs:
@@ -147,21 +214,31 @@ def make_item(cat, theme, code, idx, L, G):
 
 def row_html(r, total):
     q = " ".join([r["code"], r["name"], r["idx"], r["theme"], r["cat"]]).lower()
-    pct = f"{(r['share'] or 0) / total * 100:.1f}%" if (total and r["share"] is not None) else "—"
+    pctv = (r["share"] or 0) / total * 100 if (total and r["share"] is not None) else -1
+    pct = f"{pctv:.1f}%" if pctv >= 0 else "—"
     st = ('<span class="st-live">在档</span>' if r["live"]
           else f'<span class="st-off">已停止披露 · {esc(r["last"])}</span>')
     src = (f'<span class="tag {esc(r["source"])}">'
            f'{"沪" if r["source"] == "sse" else "深"}</span>') if r["source"] else "—"
-    return (f'<tr class="row" data-q="{esc(q)}" data-live="{1 if r["live"] else 0}">'
+    return (f'<tr class="row" data-q="{esc(q)}" data-live="{1 if r["live"] else 0}" '
+            f'data-code="{esc(r["code"])}" data-name="{esc(r["name"])}" '
+            f'data-share="{r["share"] if r["share"] is not None else -1}" '
+            f'data-pct="{pctv:.2f}" data-src="{esc(r["source"] or "")}" '
+            f'data-live-v="{1 if r["live"] else 0}">'
             f'<td class="code">{esc(r["code"])}</td><td>{esc(r["name"])}</td>'
             f'<td class="idx idxcol">{esc(r["idx"])}</td><td class="num">{fnum(r["share"])}</td>'
             f'<td class="num">{pct}</td><td class="srccol">{src}</td><td>{st}</td></tr>')
 
 
+_HEADS = [("code", "代码", ""), ("name", "ETF简称", ""), ("idx", "跟踪指数 / 标签", "idxcol"),
+          ("share", "份额(亿份)", "num"), ("pct", "占主题", "num"),
+          ("src", "交易所", "srccol"), ("live-v", "状态", "")]
+
+
 def table_html(items, total):
-    head = ('<table><thead><tr><th>代码</th><th>ETF简称</th><th class="idxcol">跟踪指数 / 标签</th>'
-            '<th style="text-align:right">份额(亿份)</th><th style="text-align:right">占主题</th>'
-            '<th class="srccol">交易所</th><th>状态</th></tr></thead><tbody>')
+    head = '<table><thead><tr>' + "".join(
+        f'<th class="sortable {cls}" data-key="{k}" style="{"text-align:right" if k in ("share","pct") else ""}">'
+        f'{label}<span class="arw">↕</span></th>' for k, label, cls in _HEADS) + '</tr></thead><tbody>'
     return head + "".join(row_html(r, total) for r in items) + "</tbody></table>"
 
 
@@ -205,7 +282,12 @@ def build(out: Path):
          "</div><div class='toolbar'>",
          "<input type='text' id='q' placeholder='搜索代码 / 简称 / 指数 / 主题 / 板块…'>",
          "<label class='chk'><input type='checkbox' id='liveOnly'> 仅显示在档</label>",
-         "<button id='expand'>展开全部</button><button id='collapse'>折叠全部</button>"
+         "<button id='expand'>展开全部</button><button id='collapse'>折叠全部</button>",
+         "<span class='sortgrp' data-scope='theme'>主题排序: "
+         "<button class='sortbtn' data-key='share' data-dir='-1'>份额↓</button>"
+         "<button class='sortbtn' data-key='share' data-dir='1'>份额↑</button>"
+         "<button class='sortbtn' data-key='cnt' data-dir='-1'>数量↓</button>"
+         "<button class='sortbtn' data-key='cnt' data-dir='1'>数量↑</button></span>",
          "<button id='clear'>重置</button>",
          f"<span id='cnt'>共 {n_total} 只</span></div><div class='nav'>",
          "".join(f"<a href='#cat{i}'>{esc(c)}</a>" for i, c in enumerate(cats)),
@@ -217,16 +299,17 @@ def build(out: Path):
         nl = sum(1 for t in ths for r in by.get((c, t), []) if r["live"])
         P.append(f"<section class='cat' id='cat{i}'><div class='cat-h'><h2>{esc(c)}</h2>"
                  f"<span class='m'>{len(ths)} 个主题 · {nc} 只标的 · 在档 {nl} 只 · "
-                 f"合计 {ct[c]:,.1f} 亿份</span></div>")
+                 f"合计 {ct[c]:,.1f} 亿份</span></div><div class='theme-list'>")
         for t in ths:
             items = by.get((c, t), [])
             v = tt.get((c, t), 0)
             pct = v / ct[c] * 100 if ct[c] else 0
-            P.append(f"<details class='theme'><summary><span class='th-name'>{esc(t)}</span>"
+            P.append(f"<details class='theme' data-share='{v:.4f}' data-cnt='{len(items)}'>"
+                     f"<summary><span class='th-name'>{esc(t)}</span>"
                      f"<span class='th-m'>{len(items)} 只 · {v:,.1f} 亿份 · 占板块 {pct:.1f}%</span>"
                      f"<span class='bar'><i style='width:{min(pct, 100):.1f}%'></i></span></summary>"
                      f"<div class='tbl'>{table_html(items, v)}</div></details>")
-        P.append("</section>")
+        P.append("</div></section>")
 
     ut = sum(r["share"] or 0 for r in un)
     P.append("<section class='cat' id='unmapped'><div class='cat-h'><h2>未分类标的</h2>"

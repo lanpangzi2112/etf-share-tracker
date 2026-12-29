@@ -53,6 +53,9 @@ jobs:
       - name: 生成 HTML 看板
         run: python src/build_report.py
 
+      - name: 生成 ETF 分类清单
+        run: python src/tools/build_catalog.py --out docs/catalog.html
+
       - name: 提交数据与看板
         run: |
           git config user.name "github-actions[bot]"
